@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1394
+# 规则统计: 1396
 
 no_resolve: true
 domain_set:
@@ -692,6 +692,7 @@ domain_suffix_set:
   - jjzyy.org
   - jkgeek.com
   - jnsjz.com
+  - jqcha.com
   - jsj.top
   - jspvz.com
   - jtti.cc
@@ -1004,6 +1005,7 @@ domain_suffix_set:
   - scratch5.com
   - sct.ftqq.com
   - scyol.com
+  - sczhgx.com
   - sdk-log-upload-os.hoyoverse.com
   - sduc.cloud
   - seaflysoft.com

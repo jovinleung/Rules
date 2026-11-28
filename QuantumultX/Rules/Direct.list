@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1394
+# 规则统计: 1396
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -689,6 +689,7 @@ HOST-SUFFIX,jjwer.com,Direct
 HOST-SUFFIX,jjzyy.org,Direct
 HOST-SUFFIX,jkgeek.com,Direct
 HOST-SUFFIX,jnsjz.com,Direct
+HOST-SUFFIX,jqcha.com,Direct
 HOST-SUFFIX,jsj.top,Direct
 HOST-SUFFIX,jspvz.com,Direct
 HOST-SUFFIX,jtti.cc,Direct
@@ -1001,6 +1002,7 @@ HOST-SUFFIX,scnyw.com,Direct
 HOST-SUFFIX,scratch5.com,Direct
 HOST-SUFFIX,sct.ftqq.com,Direct
 HOST-SUFFIX,scyol.com,Direct
+HOST-SUFFIX,sczhgx.com,Direct
 HOST-SUFFIX,sdk-log-upload-os.hoyoverse.com,Direct
 HOST-SUFFIX,sduc.cloud,Direct
 HOST-SUFFIX,seaflysoft.com,Direct

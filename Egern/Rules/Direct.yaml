@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1397
+# 规则统计: 1404
 
 no_resolve: true
 domain_set:
@@ -38,6 +38,7 @@ domain_suffix_set:
   - 0044696.com
   - 028zk01.net
   - 03241119.xyz
+  - 03917003.com
   - 04805545.com
   - 0734cn.top
   - 0759mall.com
@@ -368,6 +369,7 @@ domain_suffix_set:
   - diyiedu.com
   - dldcsj.com
   - dnshe.com
+  - doc110.com
   - docker.1panel.live
   - docker.kejilion.pro
   - docker.unsee.tech
@@ -459,6 +461,7 @@ domain_suffix_set:
   - fzshouji.com
   - fzvcolco.com
   - fzwqq.com
+  - g74.com
   - g7c3wqc.cc
   - gacicv.com
   - gaishitongshu.com
@@ -619,6 +622,7 @@ domain_suffix_set:
   - hwjianmo.com
   - hwwlyz.com
   - hwzuku.com
+  - hxzhyl.com
   - hybiome.com
   - hzhuanen.top
   - hzlawyer.net
@@ -838,6 +842,7 @@ domain_suffix_set:
   - moctory.com
   - modaiyun.com
   - modelscope.net
+  - mojuedu.com
   - monkeyray.net
   - montain.top
   - morefuntengyun.com
@@ -1293,6 +1298,7 @@ domain_suffix_set:
   - xzsckj.com
   - xzzhtc.com
   - yayi360.com
+  - yc027.com
   - ychpt.com
   - ycjintou.com
   - ycoo.net
@@ -1334,6 +1340,7 @@ domain_suffix_set:
   - yueyouqu.com
   - yunqin.online
   - yunzuoye.net
+  - yx007.com
   - yydsys.de
   - yyshub.top
   - yyxdmn.com

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1404
+# 规则统计: 1405
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -897,6 +897,7 @@ HOST-SUFFIX,onebuygz.com,Direct
 HOST-SUFFIX,onesetapp.com,Direct
 HOST-SUFFIX,onetoken.sh,Direct
 HOST-SUFFIX,onetools.top,Direct
+HOST-SUFFIX,open.ad.jp,Direct
 HOST-SUFFIX,openappfilter.com,Direct
 HOST-SUFFIX,opencool.top,Direct
 HOST-SUFFIX,openevai.com,Direct

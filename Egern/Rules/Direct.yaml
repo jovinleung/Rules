@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1404
+# 规则统计: 1405
 
 no_resolve: true
 domain_set:
@@ -900,6 +900,7 @@ domain_suffix_set:
   - onesetapp.com
   - onetoken.sh
   - onetools.top
+  - open.ad.jp
   - openappfilter.com
   - opencool.top
   - openevai.com

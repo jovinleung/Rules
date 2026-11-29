@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1404
+# 规则统计: 1405
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -897,6 +897,7 @@ DOMAIN-SUFFIX,onebuygz.com
 DOMAIN-SUFFIX,onesetapp.com
 DOMAIN-SUFFIX,onetoken.sh
 DOMAIN-SUFFIX,onetools.top
+DOMAIN-SUFFIX,open.ad.jp
 DOMAIN-SUFFIX,openappfilter.com
 DOMAIN-SUFFIX,opencool.top
 DOMAIN-SUFFIX,openevai.com

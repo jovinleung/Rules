@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1396
+# 规则统计: 1397
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -617,6 +617,7 @@ HOST-SUFFIX,hwjianmo.com,Direct
 HOST-SUFFIX,hwwlyz.com,Direct
 HOST-SUFFIX,hwzuku.com,Direct
 HOST-SUFFIX,hybiome.com,Direct
+HOST-SUFFIX,hzhuanen.top,Direct
 HOST-SUFFIX,hzlawyer.net,Direct
 HOST-SUFFIX,hzqsn.com,Direct
 HOST-SUFFIX,hzssjp.com,Direct

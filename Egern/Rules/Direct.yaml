@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1396
+# 规则统计: 1397
 
 no_resolve: true
 domain_set:
@@ -620,6 +620,7 @@ domain_suffix_set:
   - hwwlyz.com
   - hwzuku.com
   - hybiome.com
+  - hzhuanen.top
   - hzlawyer.net
   - hzqsn.com
   - hzssjp.com

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1405
+# 规则统计: 1410
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -53,6 +53,7 @@ HOST-SUFFIX,12zayb.com,Direct
 HOST-SUFFIX,1335273.com,Direct
 HOST-SUFFIX,14590562.com,Direct
 HOST-SUFFIX,153532.com,Direct
+HOST-SUFFIX,16688.store,Direct
 HOST-SUFFIX,17van.com,Direct
 HOST-SUFFIX,1996999.xyz,Direct
 HOST-SUFFIX,1o057bolbb.com,Direct
@@ -279,6 +280,8 @@ HOST-SUFFIX,cg3da.com,Direct
 HOST-SUFFIX,cgicop.com,Direct
 HOST-SUFFIX,changjirb.com,Direct
 HOST-SUFFIX,changzhi.top,Direct
+HOST-SUFFIX,chaodingjizhi.com,Direct
+HOST-SUFFIX,chaodingroi.com,Direct
 HOST-SUFFIX,chaoway.net,Direct
 HOST-SUFFIX,chatlabs.net,Direct
 HOST-SUFFIX,chaxunjiao.com,Direct
@@ -679,6 +682,7 @@ HOST-SUFFIX,jfyxw.com,Direct
 HOST-SUFFIX,jh96095.com,Direct
 HOST-SUFFIX,jiangningwater.com,Direct
 HOST-SUFFIX,jiangyuxj.com,Direct
+HOST-SUFFIX,jianqingtech.com,Direct
 HOST-SUFFIX,jianzhixiaoke.net,Direct
 HOST-SUFFIX,jiaohukejian.com,Direct
 HOST-SUFFIX,jiaoyanyun.com,Direct
@@ -1336,6 +1340,7 @@ HOST-SUFFIX,yshoufa.com,Direct
 HOST-SUFFIX,yuanqidesk3.com,Direct
 HOST-SUFFIX,yueti.vip,Direct
 HOST-SUFFIX,yueyouqu.com,Direct
+HOST-SUFFIX,yunchen888.com,Direct
 HOST-SUFFIX,yunqin.online,Direct
 HOST-SUFFIX,yunzuoye.net,Direct
 HOST-SUFFIX,yx007.com,Direct

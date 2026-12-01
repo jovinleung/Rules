@@ -1,7 +1,7 @@
 # 规则名称: ProxyGFW
-# 规则统计: 8018
+# 规则统计: 8019
 
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
 DOMAIN,api.githubcopilot.com
@@ -5385,6 +5385,7 @@ DOMAIN-SUFFIX,producthunt.com
 DOMAIN-SUFFIX,project-syndicate.org
 DOMAIN-SUFFIX,prometheus.io
 DOMAIN-SUFFIX,prompthero.com
+DOMAIN-SUFFIX,propertyguru.com
 DOMAIN-SUFFIX,proporn.com
 DOMAIN-SUFFIX,prosciana.com
 DOMAIN-SUFFIX,prosiben.de

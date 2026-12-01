@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1405
+# 规则统计: 1410
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -53,6 +53,7 @@ DOMAIN-SUFFIX,12zayb.com
 DOMAIN-SUFFIX,1335273.com
 DOMAIN-SUFFIX,14590562.com
 DOMAIN-SUFFIX,153532.com
+DOMAIN-SUFFIX,16688.store
 DOMAIN-SUFFIX,17van.com
 DOMAIN-SUFFIX,1996999.xyz
 DOMAIN-SUFFIX,1o057bolbb.com
@@ -279,6 +280,8 @@ DOMAIN-SUFFIX,cg3da.com
 DOMAIN-SUFFIX,cgicop.com
 DOMAIN-SUFFIX,changjirb.com
 DOMAIN-SUFFIX,changzhi.top
+DOMAIN-SUFFIX,chaodingjizhi.com
+DOMAIN-SUFFIX,chaodingroi.com
 DOMAIN-SUFFIX,chaoway.net
 DOMAIN-SUFFIX,chatlabs.net
 DOMAIN-SUFFIX,chaxunjiao.com
@@ -679,6 +682,7 @@ DOMAIN-SUFFIX,jfyxw.com
 DOMAIN-SUFFIX,jh96095.com
 DOMAIN-SUFFIX,jiangningwater.com
 DOMAIN-SUFFIX,jiangyuxj.com
+DOMAIN-SUFFIX,jianqingtech.com
 DOMAIN-SUFFIX,jianzhixiaoke.net
 DOMAIN-SUFFIX,jiaohukejian.com
 DOMAIN-SUFFIX,jiaoyanyun.com
@@ -1336,6 +1340,7 @@ DOMAIN-SUFFIX,yshoufa.com
 DOMAIN-SUFFIX,yuanqidesk3.com
 DOMAIN-SUFFIX,yueti.vip
 DOMAIN-SUFFIX,yueyouqu.com
+DOMAIN-SUFFIX,yunchen888.com
 DOMAIN-SUFFIX,yunqin.online
 DOMAIN-SUFFIX,yunzuoye.net
 DOMAIN-SUFFIX,yx007.com

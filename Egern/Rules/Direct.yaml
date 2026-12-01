@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1405
+# 规则统计: 1410
 
 no_resolve: true
 domain_set:
@@ -56,6 +56,7 @@ domain_suffix_set:
   - 1335273.com
   - 14590562.com
   - 153532.com
+  - 16688.store
   - 17van.com
   - 1996999.xyz
   - 1o057bolbb.com
@@ -282,6 +283,8 @@ domain_suffix_set:
   - cgicop.com
   - changjirb.com
   - changzhi.top
+  - chaodingjizhi.com
+  - chaodingroi.com
   - chaoway.net
   - chatlabs.net
   - chaxunjiao.com
@@ -682,6 +685,7 @@ domain_suffix_set:
   - jh96095.com
   - jiangningwater.com
   - jiangyuxj.com
+  - jianqingtech.com
   - jianzhixiaoke.net
   - jiaohukejian.com
   - jiaoyanyun.com
@@ -1339,6 +1343,7 @@ domain_suffix_set:
   - yuanqidesk3.com
   - yueti.vip
   - yueyouqu.com
+  - yunchen888.com
   - yunqin.online
   - yunzuoye.net
   - yx007.com

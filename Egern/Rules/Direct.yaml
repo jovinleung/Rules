@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1410
+# 规则统计: 1411
 
 no_resolve: true
 domain_set:
@@ -596,6 +596,7 @@ domain_suffix_set:
   - hongxingdl.love
   - hongyanyanbaihuo.online
   - hooos.com
+  - houwei-tech.com
   - hoyoget.com
   - hpr7e.top
   - hprtupgrade.com

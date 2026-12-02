@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1410
+# 规则统计: 1411
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -593,6 +593,7 @@ HOST-SUFFIX,hongxingdl.com,Direct
 HOST-SUFFIX,hongxingdl.love,Direct
 HOST-SUFFIX,hongyanyanbaihuo.online,Direct
 HOST-SUFFIX,hooos.com,Direct
+HOST-SUFFIX,houwei-tech.com,Direct
 HOST-SUFFIX,hoyoget.com,Direct
 HOST-SUFFIX,hpr7e.top,Direct
 HOST-SUFFIX,hprtupgrade.com,Direct

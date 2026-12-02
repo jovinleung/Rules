@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1410
+# 规则统计: 1411
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -593,6 +593,7 @@ DOMAIN-SUFFIX,hongxingdl.com
 DOMAIN-SUFFIX,hongxingdl.love
 DOMAIN-SUFFIX,hongyanyanbaihuo.online
 DOMAIN-SUFFIX,hooos.com
+DOMAIN-SUFFIX,houwei-tech.com
 DOMAIN-SUFFIX,hoyoget.com
 DOMAIN-SUFFIX,hpr7e.top
 DOMAIN-SUFFIX,hprtupgrade.com

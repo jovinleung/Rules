@@ -1,5 +1,5 @@
 # 规则名称: ProxyGFW
-# 规则统计: 8019
+# 规则统计: 8023
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,ProxyGFW
 HOST,ai.google.dev,ProxyGFW
@@ -30,7 +30,10 @@ HOST,steamusercontent-a.akamaihd.net,ProxyGFW
 HOST,steamuserimages-a.akamaihd.net,ProxyGFW
 HOST,store.ui.com.cn,ProxyGFW
 HOST,sydney.bing.com,ProxyGFW
+HOST,tailscale.com,ProxyGFW
+HOST,ts.net,ProxyGFW
 HOST,wego.here.com,ProxyGFW
+HOST,www.tailscale.com,ProxyGFW
 HOST-SUFFIX,000webhost.com,ProxyGFW
 HOST-SUFFIX,0rz.tw,ProxyGFW
 HOST-SUFFIX,1-apple.com.tw,ProxyGFW
@@ -5946,6 +5949,7 @@ HOST-SUFFIX,simpleswap.io,ProxyGFW
 HOST-SUFFIX,simplex.chat,ProxyGFW
 HOST-SUFFIX,sina.com.hk,ProxyGFW
 HOST-SUFFIX,sinchew.com.my,ProxyGFW
+HOST-SUFFIX,singaporeair.com,ProxyGFW
 HOST-SUFFIX,singaporepools.com.sg,ProxyGFW
 HOST-SUFFIX,singfortibet.com,ProxyGFW
 HOST-SUFFIX,singlelogin.se,ProxyGFW

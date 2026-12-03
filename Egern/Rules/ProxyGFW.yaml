@@ -1,5 +1,5 @@
 # 规则名称: ProxyGFW
-# 规则统计: 8018
+# 规则统计: 8022
 
 no_resolve: true
 domain_set:
@@ -32,7 +32,10 @@ domain_set:
   - steamuserimages-a.akamaihd.net
   - store.ui.com.cn
   - sydney.bing.com
+  - tailscale.com
+  - ts.net
   - wego.here.com
+  - www.tailscale.com
 domain_suffix_set:
   - 000webhost.com
   - 0rz.tw
@@ -5949,6 +5952,7 @@ domain_suffix_set:
   - simplex.chat
   - sina.com.hk
   - sinchew.com.my
+  - singaporeair.com
   - singaporepools.com.sg
   - singfortibet.com
   - singlelogin.se

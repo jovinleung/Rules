@@ -1,5 +1,5 @@
 # 规则名称: Proxy
-# 规则统计: 1365
+# 规则统计: 1369
 
 HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,Proxy
 HOST,ccmdl.adobe.com,Proxy
@@ -8,7 +8,10 @@ HOST,ees.elsevier.com,Proxy
 HOST,help.ubnt.com,Proxy
 HOST,news.ycombinator.com,Proxy
 HOST,store.ui.com.cn,Proxy
+HOST,tailscale.com,Proxy
+HOST,ts.net,Proxy
 HOST,wego.here.com,Proxy
+HOST,www.tailscale.com,Proxy
 HOST-SUFFIX,1024.day,Proxy
 HOST-SUFFIX,123av.com,Proxy
 HOST-SUFFIX,123av.me,Proxy
@@ -1053,6 +1056,7 @@ HOST-SUFFIX,signal.art,Proxy
 HOST-SUFFIX,signal.org,Proxy
 HOST-SUFFIX,signalusers.org,Proxy
 HOST-SUFFIX,silca.cc,Proxy
+HOST-SUFFIX,singaporeair.com,Proxy
 HOST-SUFFIX,sjv.io,Proxy
 HOST-SUFFIX,sk,Proxy
 HOST-SUFFIX,sketch.cloud,Proxy

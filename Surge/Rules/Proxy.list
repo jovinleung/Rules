@@ -1,5 +1,5 @@
 # 规则名称: Proxy
-# 规则统计: 1365
+# 规则统计: 1369
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ccmdl.adobe.com
@@ -8,7 +8,10 @@ DOMAIN,ees.elsevier.com
 DOMAIN,help.ubnt.com
 DOMAIN,news.ycombinator.com
 DOMAIN,store.ui.com.cn
+DOMAIN,tailscale.com
+DOMAIN,ts.net
 DOMAIN,wego.here.com
+DOMAIN,www.tailscale.com
 DOMAIN-SUFFIX,1024.day
 DOMAIN-SUFFIX,123av.com
 DOMAIN-SUFFIX,123av.me
@@ -1053,6 +1056,7 @@ DOMAIN-SUFFIX,signal.art
 DOMAIN-SUFFIX,signal.org
 DOMAIN-SUFFIX,signalusers.org
 DOMAIN-SUFFIX,silca.cc
+DOMAIN-SUFFIX,singaporeair.com
 DOMAIN-SUFFIX,sjv.io
 DOMAIN-SUFFIX,sk
 DOMAIN-SUFFIX,sketch.cloud

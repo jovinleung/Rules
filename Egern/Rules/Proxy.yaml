@@ -1,5 +1,5 @@
 # 规则名称: Proxy
-# 规则统计: 1364
+# 规则统计: 1368
 
 no_resolve: true
 domain_set:
@@ -10,7 +10,10 @@ domain_set:
   - help.ubnt.com
   - news.ycombinator.com
   - store.ui.com.cn
+  - tailscale.com
+  - ts.net
   - wego.here.com
+  - www.tailscale.com
 domain_suffix_set:
   - 1024.day
   - 123av.com
@@ -1056,6 +1059,7 @@ domain_suffix_set:
   - signal.org
   - signalusers.org
   - silca.cc
+  - singaporeair.com
   - sjv.io
   - sk
   - sketch.cloud

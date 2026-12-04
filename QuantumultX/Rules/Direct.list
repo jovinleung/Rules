@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1708
+# 规则统计: 1715
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -662,6 +662,7 @@ HOST-SUFFIX,haofanhuoban.com,Direct
 HOST-SUFFIX,haojieyun.com,Direct
 HOST-SUFFIX,haoxueche.com,Direct
 HOST-SUFFIX,harbourmooc.com,Direct
+HOST-SUFFIX,haruhana.icu,Direct
 HOST-SUFFIX,hbcof.com,Direct
 HOST-SUFFIX,hbctic.com,Direct
 HOST-SUFFIX,hbymfswz.com,Direct
@@ -937,6 +938,7 @@ HOST-SUFFIX,mifeng.plus,Direct
 HOST-SUFFIX,mifon.com,Direct
 HOST-SUFFIX,mifosy.com,Direct
 HOST-SUFFIX,mikus.ink,Direct
+HOST-SUFFIX,mimipow.com,Direct
 HOST-SUFFIX,minekuai.com,Direct
 HOST-SUFFIX,minor-api-os.hoyoverse.com,Direct
 HOST-SUFFIX,miraiemby.com,Direct
@@ -969,6 +971,7 @@ HOST-SUFFIX,mystery0.vip,Direct
 HOST-SUFFIX,mytentv.com,Direct
 HOST-SUFFIX,myviewcloud.com,Direct
 HOST-SUFFIX,mzbcars.com,Direct
+HOST-SUFFIX,n5m2m.cc,Direct
 HOST-SUFFIX,naitanghuyu.com,Direct
 HOST-SUFFIX,naixi.com,Direct
 HOST-SUFFIX,nanhuabx.com,Direct
@@ -988,6 +991,7 @@ HOST-SUFFIX,nmjsjs.com,Direct
 HOST-SUFFIX,nn.ci,Direct
 HOST-SUFFIX,no-mad-sub.one,Direct
 HOST-SUFFIX,nodcloud.com,Direct
+HOST-SUFFIX,noth.me,Direct
 HOST-SUFFIX,noyer.eu.org,Direct
 HOST-SUFFIX,nq6jitu4y.com,Direct
 HOST-SUFFIX,nuanxinhm.com,Direct
@@ -1077,6 +1081,7 @@ HOST-SUFFIX,qingjiansoft.com,Direct
 HOST-SUFFIX,qinglue.com,Direct
 HOST-SUFFIX,qiongshu.net,Direct
 HOST-SUFFIX,qiuquan.org,Direct
+HOST-SUFFIX,qjfyx.com,Direct
 HOST-SUFFIX,qjmotorlink.com,Direct
 HOST-SUFFIX,qmeng.top,Direct
 HOST-SUFFIX,qmpx.net,Direct
@@ -1255,6 +1260,7 @@ HOST-SUFFIX,tozi-cn.top,Direct
 HOST-SUFFIX,tracker.ink,Direct
 HOST-SUFFIX,trjho.com,Direct
 HOST-SUFFIX,ts3.ink,Direct
+HOST-SUFFIX,ttcl.top,Direct
 HOST-SUFFIX,ttshitu.com,Direct
 HOST-SUFFIX,tualatin.club,Direct
 HOST-SUFFIX,tulipsport.com,Direct
@@ -1454,6 +1460,7 @@ HOST-SUFFIX,yunqin.online,Direct
 HOST-SUFFIX,yunzuoye.net,Direct
 HOST-SUFFIX,yx007.com,Direct
 HOST-SUFFIX,yydsys.de,Direct
+HOST-SUFFIX,yylit.com,Direct
 HOST-SUFFIX,yyshub.top,Direct
 HOST-SUFFIX,yyxdmn.com,Direct
 HOST-SUFFIX,yzcsoft.com,Direct

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1708
+# 规则统计: 1715
 
 no_resolve: true
 domain_set:
@@ -665,6 +665,7 @@ domain_suffix_set:
   - haojieyun.com
   - haoxueche.com
   - harbourmooc.com
+  - haruhana.icu
   - hbcof.com
   - hbctic.com
   - hbymfswz.com
@@ -940,6 +941,7 @@ domain_suffix_set:
   - mifon.com
   - mifosy.com
   - mikus.ink
+  - mimipow.com
   - minekuai.com
   - minor-api-os.hoyoverse.com
   - miraiemby.com
@@ -972,6 +974,7 @@ domain_suffix_set:
   - mytentv.com
   - myviewcloud.com
   - mzbcars.com
+  - n5m2m.cc
   - naitanghuyu.com
   - naixi.com
   - nanhuabx.com
@@ -991,6 +994,7 @@ domain_suffix_set:
   - nn.ci
   - no-mad-sub.one
   - nodcloud.com
+  - noth.me
   - noyer.eu.org
   - nq6jitu4y.com
   - nuanxinhm.com
@@ -1080,6 +1084,7 @@ domain_suffix_set:
   - qinglue.com
   - qiongshu.net
   - qiuquan.org
+  - qjfyx.com
   - qjmotorlink.com
   - qmeng.top
   - qmpx.net
@@ -1258,6 +1263,7 @@ domain_suffix_set:
   - tracker.ink
   - trjho.com
   - ts3.ink
+  - ttcl.top
   - ttshitu.com
   - tualatin.club
   - tulipsport.com
@@ -1457,6 +1463,7 @@ domain_suffix_set:
   - yunzuoye.net
   - yx007.com
   - yydsys.de
+  - yylit.com
   - yyshub.top
   - yyxdmn.com
   - yzcsoft.com

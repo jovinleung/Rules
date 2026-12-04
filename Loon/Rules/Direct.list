@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1708
+# 规则统计: 1715
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -662,6 +662,7 @@ DOMAIN-SUFFIX,haofanhuoban.com
 DOMAIN-SUFFIX,haojieyun.com
 DOMAIN-SUFFIX,haoxueche.com
 DOMAIN-SUFFIX,harbourmooc.com
+DOMAIN-SUFFIX,haruhana.icu
 DOMAIN-SUFFIX,hbcof.com
 DOMAIN-SUFFIX,hbctic.com
 DOMAIN-SUFFIX,hbymfswz.com
@@ -937,6 +938,7 @@ DOMAIN-SUFFIX,mifeng.plus
 DOMAIN-SUFFIX,mifon.com
 DOMAIN-SUFFIX,mifosy.com
 DOMAIN-SUFFIX,mikus.ink
+DOMAIN-SUFFIX,mimipow.com
 DOMAIN-SUFFIX,minekuai.com
 DOMAIN-SUFFIX,minor-api-os.hoyoverse.com
 DOMAIN-SUFFIX,miraiemby.com
@@ -969,6 +971,7 @@ DOMAIN-SUFFIX,mystery0.vip
 DOMAIN-SUFFIX,mytentv.com
 DOMAIN-SUFFIX,myviewcloud.com
 DOMAIN-SUFFIX,mzbcars.com
+DOMAIN-SUFFIX,n5m2m.cc
 DOMAIN-SUFFIX,naitanghuyu.com
 DOMAIN-SUFFIX,naixi.com
 DOMAIN-SUFFIX,nanhuabx.com
@@ -988,6 +991,7 @@ DOMAIN-SUFFIX,nmjsjs.com
 DOMAIN-SUFFIX,nn.ci
 DOMAIN-SUFFIX,no-mad-sub.one
 DOMAIN-SUFFIX,nodcloud.com
+DOMAIN-SUFFIX,noth.me
 DOMAIN-SUFFIX,noyer.eu.org
 DOMAIN-SUFFIX,nq6jitu4y.com
 DOMAIN-SUFFIX,nuanxinhm.com
@@ -1077,6 +1081,7 @@ DOMAIN-SUFFIX,qingjiansoft.com
 DOMAIN-SUFFIX,qinglue.com
 DOMAIN-SUFFIX,qiongshu.net
 DOMAIN-SUFFIX,qiuquan.org
+DOMAIN-SUFFIX,qjfyx.com
 DOMAIN-SUFFIX,qjmotorlink.com
 DOMAIN-SUFFIX,qmeng.top
 DOMAIN-SUFFIX,qmpx.net
@@ -1255,6 +1260,7 @@ DOMAIN-SUFFIX,tozi-cn.top
 DOMAIN-SUFFIX,tracker.ink
 DOMAIN-SUFFIX,trjho.com
 DOMAIN-SUFFIX,ts3.ink
+DOMAIN-SUFFIX,ttcl.top
 DOMAIN-SUFFIX,ttshitu.com
 DOMAIN-SUFFIX,tualatin.club
 DOMAIN-SUFFIX,tulipsport.com
@@ -1454,6 +1460,7 @@ DOMAIN-SUFFIX,yunqin.online
 DOMAIN-SUFFIX,yunzuoye.net
 DOMAIN-SUFFIX,yx007.com
 DOMAIN-SUFFIX,yydsys.de
+DOMAIN-SUFFIX,yylit.com
 DOMAIN-SUFFIX,yyshub.top
 DOMAIN-SUFFIX,yyxdmn.com
 DOMAIN-SUFFIX,yzcsoft.com

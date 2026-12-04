@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1715
+# 规则统计: 1716
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -605,6 +605,7 @@ DOMAIN-SUFFIX,gny.net
 DOMAIN-SUFFIX,goalmapapp.com
 DOMAIN-SUFFIX,goka.top
 DOMAIN-SUFFIX,gongxiangjizhang.com
+DOMAIN-SUFFIX,gonkamasn.com
 DOMAIN-SUFFIX,goodnotesapp.com.cn
 DOMAIN-SUFFIX,goodq.top
 DOMAIN-SUFFIX,goofish.pro

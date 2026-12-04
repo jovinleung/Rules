@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1715
+# 规则统计: 1716
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -605,6 +605,7 @@ HOST-SUFFIX,gny.net,Direct
 HOST-SUFFIX,goalmapapp.com,Direct
 HOST-SUFFIX,goka.top,Direct
 HOST-SUFFIX,gongxiangjizhang.com,Direct
+HOST-SUFFIX,gonkamasn.com,Direct
 HOST-SUFFIX,goodnotesapp.com.cn,Direct
 HOST-SUFFIX,goodq.top,Direct
 HOST-SUFFIX,goofish.pro,Direct

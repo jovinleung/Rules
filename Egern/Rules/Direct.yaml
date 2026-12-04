@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1715
+# 规则统计: 1716
 
 no_resolve: true
 domain_set:
@@ -608,6 +608,7 @@ domain_suffix_set:
   - goalmapapp.com
   - goka.top
   - gongxiangjizhang.com
+  - gonkamasn.com
   - goodnotesapp.com.cn
   - goodq.top
   - goofish.pro

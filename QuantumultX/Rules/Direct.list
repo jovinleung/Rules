@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1719
+# 规则统计: 1724
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -412,6 +412,7 @@ HOST-SUFFIX,cloudllll.com,Direct
 HOST-SUFFIX,cloudseekr.com,Direct
 HOST-SUFFIX,cmbc.run,Direct
 HOST-SUFFIX,cmhk.com,Direct
+HOST-SUFFIX,cmrh.com,Direct
 HOST-SUFFIX,cn-music.mefun.vip,Direct
 HOST-SUFFIX,cnb.space,Direct
 HOST-SUFFIX,cnspeedtest.cn,Direct
@@ -430,6 +431,7 @@ HOST-SUFFIX,cqjypg.com,Direct
 HOST-SUFFIX,cqnbmarathon.com,Direct
 HOST-SUFFIX,crrcgo.cc,Direct
 HOST-SUFFIX,crtyhr.com,Direct
+HOST-SUFFIX,csasnet.net,Direct
 HOST-SUFFIX,csqaq.com,Direct
 HOST-SUFFIX,csrqoa.com,Direct
 HOST-SUFFIX,ctzpj.com,Direct
@@ -968,6 +970,7 @@ HOST-SUFFIX,muhemob.com,Direct
 HOST-SUFFIX,mulingyuer.com,Direct
 HOST-SUFFIX,myfenghua.com,Direct
 HOST-SUFFIX,mykuaidi.com,Direct
+HOST-SUFFIX,mynocode.host,Direct
 HOST-SUFFIX,myrny.xin,Direct
 HOST-SUFFIX,myshopex.com,Direct
 HOST-SUFFIX,mystery0.vip,Direct
@@ -1436,6 +1439,7 @@ HOST-SUFFIX,yibanbianji.com,Direct
 HOST-SUFFIX,yicaiykt.com,Direct
 HOST-SUFFIX,yikeapi.com,Direct
 HOST-SUFFIX,yingshi.dog,Direct
+HOST-SUFFIX,yinuofuli.com,Direct
 HOST-SUFFIX,yishares.com,Direct
 HOST-SUFFIX,yiso.fun,Direct
 HOST-SUFFIX,yixc.com,Direct
@@ -1450,6 +1454,7 @@ HOST-SUFFIX,yojoy.mobi,Direct
 HOST-SUFFIX,yojoy.vip,Direct
 HOST-SUFFIX,yongyu.xyz,Direct
 HOST-SUFFIX,yooc.me,Direct
+HOST-SUFFIX,yoouxuan.com,Direct
 HOST-SUFFIX,youkuimg.icu,Direct
 HOST-SUFFIX,youqian.pro,Direct
 HOST-SUFFIX,youzhiyouxing.com,Direct

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1719
+# 规则统计: 1724
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -412,6 +412,7 @@ DOMAIN-SUFFIX,cloudllll.com
 DOMAIN-SUFFIX,cloudseekr.com
 DOMAIN-SUFFIX,cmbc.run
 DOMAIN-SUFFIX,cmhk.com
+DOMAIN-SUFFIX,cmrh.com
 DOMAIN-SUFFIX,cn-music.mefun.vip
 DOMAIN-SUFFIX,cnb.space
 DOMAIN-SUFFIX,cnspeedtest.cn
@@ -430,6 +431,7 @@ DOMAIN-SUFFIX,cqjypg.com
 DOMAIN-SUFFIX,cqnbmarathon.com
 DOMAIN-SUFFIX,crrcgo.cc
 DOMAIN-SUFFIX,crtyhr.com
+DOMAIN-SUFFIX,csasnet.net
 DOMAIN-SUFFIX,csqaq.com
 DOMAIN-SUFFIX,csrqoa.com
 DOMAIN-SUFFIX,ctzpj.com
@@ -968,6 +970,7 @@ DOMAIN-SUFFIX,muhemob.com
 DOMAIN-SUFFIX,mulingyuer.com
 DOMAIN-SUFFIX,myfenghua.com
 DOMAIN-SUFFIX,mykuaidi.com
+DOMAIN-SUFFIX,mynocode.host
 DOMAIN-SUFFIX,myrny.xin
 DOMAIN-SUFFIX,myshopex.com
 DOMAIN-SUFFIX,mystery0.vip
@@ -1436,6 +1439,7 @@ DOMAIN-SUFFIX,yibanbianji.com
 DOMAIN-SUFFIX,yicaiykt.com
 DOMAIN-SUFFIX,yikeapi.com
 DOMAIN-SUFFIX,yingshi.dog
+DOMAIN-SUFFIX,yinuofuli.com
 DOMAIN-SUFFIX,yishares.com
 DOMAIN-SUFFIX,yiso.fun
 DOMAIN-SUFFIX,yixc.com
@@ -1450,6 +1454,7 @@ DOMAIN-SUFFIX,yojoy.mobi
 DOMAIN-SUFFIX,yojoy.vip
 DOMAIN-SUFFIX,yongyu.xyz
 DOMAIN-SUFFIX,yooc.me
+DOMAIN-SUFFIX,yoouxuan.com
 DOMAIN-SUFFIX,youkuimg.icu
 DOMAIN-SUFFIX,youqian.pro
 DOMAIN-SUFFIX,youzhiyouxing.com

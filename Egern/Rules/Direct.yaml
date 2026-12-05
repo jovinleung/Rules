@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1719
+# 规则统计: 1724
 
 no_resolve: true
 domain_set:
@@ -415,6 +415,7 @@ domain_suffix_set:
   - cloudseekr.com
   - cmbc.run
   - cmhk.com
+  - cmrh.com
   - cn-music.mefun.vip
   - cnb.space
   - cnspeedtest.cn
@@ -433,6 +434,7 @@ domain_suffix_set:
   - cqnbmarathon.com
   - crrcgo.cc
   - crtyhr.com
+  - csasnet.net
   - csqaq.com
   - csrqoa.com
   - ctzpj.com
@@ -971,6 +973,7 @@ domain_suffix_set:
   - mulingyuer.com
   - myfenghua.com
   - mykuaidi.com
+  - mynocode.host
   - myrny.xin
   - myshopex.com
   - mystery0.vip
@@ -1439,6 +1442,7 @@ domain_suffix_set:
   - yicaiykt.com
   - yikeapi.com
   - yingshi.dog
+  - yinuofuli.com
   - yishares.com
   - yiso.fun
   - yixc.com
@@ -1453,6 +1457,7 @@ domain_suffix_set:
   - yojoy.vip
   - yongyu.xyz
   - yooc.me
+  - yoouxuan.com
   - youkuimg.icu
   - youqian.pro
   - youzhiyouxing.com

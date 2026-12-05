@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1716
+# 规则统计: 1719
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -168,6 +168,7 @@ HOST-SUFFIX,36dm.club,Direct
 HOST-SUFFIX,373979.cc,Direct
 HOST-SUFFIX,37rk0rihje.com,Direct
 HOST-SUFFIX,3ced.top,Direct
+HOST-SUFFIX,3cfood.com,Direct
 HOST-SUFFIX,3d-apollo.com,Direct
 HOST-SUFFIX,3dwhere.com,Direct
 HOST-SUFFIX,3gxk.net,Direct
@@ -837,6 +838,7 @@ HOST-SUFFIX,kejiweixun.com,Direct
 HOST-SUFFIX,kelexuexi.com,Direct
 HOST-SUFFIX,keyoo.com,Direct
 HOST-SUFFIX,kgithub.com,Direct
+HOST-SUFFIX,kingfeer.com,Direct
 HOST-SUFFIX,kiwiot.com,Direct
 HOST-SUFFIX,kke.com.hk,Direct
 HOST-SUFFIX,kkmmy.com,Direct
@@ -1172,6 +1174,7 @@ HOST-SUFFIX,snltty.com,Direct
 HOST-SUFFIX,socbro.com,Direct
 HOST-SUFFIX,sofan.in,Direct
 HOST-SUFFIX,sollin.top,Direct
+HOST-SUFFIX,soofun.online,Direct
 HOST-SUFFIX,soulteary.com,Direct
 HOST-SUFFIX,spisec.com,Direct
 HOST-SUFFIX,spst1.com,Direct

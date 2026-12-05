@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1716
+# 规则统计: 1719
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -168,6 +168,7 @@ DOMAIN-SUFFIX,36dm.club
 DOMAIN-SUFFIX,373979.cc
 DOMAIN-SUFFIX,37rk0rihje.com
 DOMAIN-SUFFIX,3ced.top
+DOMAIN-SUFFIX,3cfood.com
 DOMAIN-SUFFIX,3d-apollo.com
 DOMAIN-SUFFIX,3dwhere.com
 DOMAIN-SUFFIX,3gxk.net
@@ -837,6 +838,7 @@ DOMAIN-SUFFIX,kejiweixun.com
 DOMAIN-SUFFIX,kelexuexi.com
 DOMAIN-SUFFIX,keyoo.com
 DOMAIN-SUFFIX,kgithub.com
+DOMAIN-SUFFIX,kingfeer.com
 DOMAIN-SUFFIX,kiwiot.com
 DOMAIN-SUFFIX,kke.com.hk
 DOMAIN-SUFFIX,kkmmy.com
@@ -1172,6 +1174,7 @@ DOMAIN-SUFFIX,snltty.com
 DOMAIN-SUFFIX,socbro.com
 DOMAIN-SUFFIX,sofan.in
 DOMAIN-SUFFIX,sollin.top
+DOMAIN-SUFFIX,soofun.online
 DOMAIN-SUFFIX,soulteary.com
 DOMAIN-SUFFIX,spisec.com
 DOMAIN-SUFFIX,spst1.com

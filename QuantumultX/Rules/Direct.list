@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1724
+# 规则统计: 1729
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -250,6 +250,7 @@ HOST-SUFFIX,admpv.net,Direct
 HOST-SUFFIX,adobe.com,Direct
 HOST-SUFFIX,adosmo.com,Direct
 HOST-SUFFIX,adsmart.cc,Direct
+HOST-SUFFIX,adyunyi.com,Direct
 HOST-SUFFIX,afeica.com,Direct
 HOST-SUFFIX,afuns.me,Direct
 HOST-SUFFIX,agag.pp.ua,Direct
@@ -813,6 +814,7 @@ HOST-SUFFIX,jsj.top,Direct
 HOST-SUFFIX,jspvz.com,Direct
 HOST-SUFFIX,jtti.cc,Direct
 HOST-SUFFIX,juantui.com,Direct
+HOST-SUFFIX,jufenba.com,Direct
 HOST-SUFFIX,julebu.co,Direct
 HOST-SUFFIX,jxjktzjt.com,Direct
 HOST-SUFFIX,jxpp.com,Direct
@@ -1210,6 +1212,7 @@ HOST-SUFFIX,sysbbs.com,Direct
 HOST-SUFFIX,szfx.top,Direct
 HOST-SUFFIX,szmtzd.com,Direct
 HOST-SUFFIX,sztopten.com,Direct
+HOST-SUFFIX,szyfyy.com,Direct
 HOST-SUFFIX,szyrtech.com,Direct
 HOST-SUFFIX,taichuansmart.com,Direct
 HOST-SUFFIX,tailgdd.com,Direct
@@ -1398,6 +1401,7 @@ HOST-SUFFIX,xiqueer.com,Direct
 HOST-SUFFIX,xiuxitong.com,Direct
 HOST-SUFFIX,xiwang.com,Direct
 HOST-SUFFIX,xixih.cc,Direct
+HOST-SUFFIX,xkdaili.com,Direct
 HOST-SUFFIX,xkkapk.com,Direct
 HOST-SUFFIX,xmearth.online,Direct
 HOST-SUFFIX,xmsnh.com,Direct
@@ -1430,6 +1434,7 @@ HOST-SUFFIX,ycyct.com,Direct
 HOST-SUFFIX,ydayc.com,Direct
 HOST-SUFFIX,ydxian.xyz,Direct
 HOST-SUFFIX,yeguo-duanju.online,Direct
+HOST-SUFFIX,yeguo.app,Direct
 HOST-SUFFIX,yeguodj.com,Direct
 HOST-SUFFIX,ygdj17.com,Direct
 HOST-SUFFIX,yh29798.com,Direct

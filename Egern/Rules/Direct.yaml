@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1724
+# 规则统计: 1729
 
 no_resolve: true
 domain_set:
@@ -253,6 +253,7 @@ domain_suffix_set:
   - adobe.com
   - adosmo.com
   - adsmart.cc
+  - adyunyi.com
   - afeica.com
   - afuns.me
   - agag.pp.ua
@@ -816,6 +817,7 @@ domain_suffix_set:
   - jspvz.com
   - jtti.cc
   - juantui.com
+  - jufenba.com
   - julebu.co
   - jxjktzjt.com
   - jxpp.com
@@ -1213,6 +1215,7 @@ domain_suffix_set:
   - szfx.top
   - szmtzd.com
   - sztopten.com
+  - szyfyy.com
   - szyrtech.com
   - taichuansmart.com
   - tailgdd.com
@@ -1401,6 +1404,7 @@ domain_suffix_set:
   - xiuxitong.com
   - xiwang.com
   - xixih.cc
+  - xkdaili.com
   - xkkapk.com
   - xmearth.online
   - xmsnh.com
@@ -1433,6 +1437,7 @@ domain_suffix_set:
   - ydayc.com
   - ydxian.xyz
   - yeguo-duanju.online
+  - yeguo.app
   - yeguodj.com
   - ygdj17.com
   - yh29798.com

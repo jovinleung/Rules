@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1737
+# 规则统计: 1739
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -234,6 +234,7 @@ HOST-SUFFIX,97973399.com,Direct
 HOST-SUFFIX,985hezi.com,Direct
 HOST-SUFFIX,998tool.com,Direct
 HOST-SUFFIX,9999jt.com,Direct
+HOST-SUFFIX,9kr8mza.top,Direct
 HOST-SUFFIX,a047.com,Direct
 HOST-SUFFIX,a0d.top,Direct
 HOST-SUFFIX,aaawz.cc,Direct
@@ -1253,6 +1254,7 @@ HOST-SUFFIX,thispx.com,Direct
 HOST-SUFFIX,thmnet.com,Direct
 HOST-SUFFIX,threep.top,Direct
 HOST-SUFFIX,threewinnersid.com,Direct
+HOST-SUFFIX,thw8p8.com,Direct
 HOST-SUFFIX,tianlala.com,Direct
 HOST-SUFFIX,tianruo.xyz,Direct
 HOST-SUFFIX,timbrd.com,Direct

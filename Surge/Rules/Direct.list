@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1737
+# 规则统计: 1739
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -234,6 +234,7 @@ DOMAIN-SUFFIX,97973399.com
 DOMAIN-SUFFIX,985hezi.com
 DOMAIN-SUFFIX,998tool.com
 DOMAIN-SUFFIX,9999jt.com
+DOMAIN-SUFFIX,9kr8mza.top
 DOMAIN-SUFFIX,a047.com
 DOMAIN-SUFFIX,a0d.top
 DOMAIN-SUFFIX,aaawz.cc
@@ -1253,6 +1254,7 @@ DOMAIN-SUFFIX,thispx.com
 DOMAIN-SUFFIX,thmnet.com
 DOMAIN-SUFFIX,threep.top
 DOMAIN-SUFFIX,threewinnersid.com
+DOMAIN-SUFFIX,thw8p8.com
 DOMAIN-SUFFIX,tianlala.com
 DOMAIN-SUFFIX,tianruo.xyz
 DOMAIN-SUFFIX,timbrd.com

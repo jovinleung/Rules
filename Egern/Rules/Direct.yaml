@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1737
+# 规则统计: 1739
 
 no_resolve: true
 domain_set:
@@ -237,6 +237,7 @@ domain_suffix_set:
   - 985hezi.com
   - 998tool.com
   - 9999jt.com
+  - 9kr8mza.top
   - a047.com
   - a0d.top
   - aaawz.cc
@@ -1256,6 +1257,7 @@ domain_suffix_set:
   - thmnet.com
   - threep.top
   - threewinnersid.com
+  - thw8p8.com
   - tianlala.com
   - tianruo.xyz
   - timbrd.com

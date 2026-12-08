@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1729
+# 规则统计: 1737
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -237,6 +237,7 @@ HOST-SUFFIX,9999jt.com,Direct
 HOST-SUFFIX,a047.com,Direct
 HOST-SUFFIX,a0d.top,Direct
 HOST-SUFFIX,aaawz.cc,Direct
+HOST-SUFFIX,abctimecdn.com,Direct
 HOST-SUFFIX,abctougu.com,Direct
 HOST-SUFFIX,acepanel.net,Direct
 HOST-SUFFIX,acgdraw.com,Direct
@@ -363,6 +364,7 @@ HOST-SUFFIX,ca-sinfusi.com,Direct
 HOST-SUFFIX,calmate.cc,Direct
 HOST-SUFFIX,canghaiip.com,Direct
 HOST-SUFFIX,cangjie-lang.net,Direct
+HOST-SUFFIX,cbge.top,Direct
 HOST-SUFFIX,cbn.id,Direct
 HOST-SUFFIX,cc-gateway.com,Direct
 HOST-SUFFIX,cc.ink,Direct
@@ -498,6 +500,7 @@ HOST-SUFFIX,ec766.com,Direct
 HOST-SUFFIX,eceshi.com,Direct
 HOST-SUFFIX,ectaiping.com,Direct
 HOST-SUFFIX,edyr2ip7zg.com,Direct
+HOST-SUFFIX,eetfo.com,Direct
 HOST-SUFFIX,eezygoapi.com,Direct
 HOST-SUFFIX,ehdjskx.com,Direct
 HOST-SUFFIX,einfo-tech.com,Direct
@@ -760,6 +763,7 @@ HOST-SUFFIX,ijdhend.com,Direct
 HOST-SUFFIX,ijingyi.com,Direct
 HOST-SUFFIX,ilucky.net,Direct
 HOST-SUFFIX,imacos.top,Direct
+HOST-SUFFIX,imhu.ink,Direct
 HOST-SUFFIX,indeedpower.com,Direct
 HOST-SUFFIX,inetlab.top,Direct
 HOST-SUFFIX,inextos.com,Direct
@@ -1048,6 +1052,7 @@ HOST-SUFFIX,pheicloud.com,Direct
 HOST-SUFFIX,pianyuan.org,Direct
 HOST-SUFFIX,piedaochuan.top,Direct
 HOST-SUFFIX,pinshuxsw.com,Direct
+HOST-SUFFIX,pistag.com,Direct
 HOST-SUFFIX,pixcheese.com,Direct
 HOST-SUFFIX,pjnoeru.top,Direct
 HOST-SUFFIX,pkghund.com,Direct
@@ -1159,6 +1164,7 @@ HOST-SUFFIX,shuangqingtech.com,Direct
 HOST-SUFFIX,shuangxiumall.com,Direct
 HOST-SUFFIX,shuinfo.com,Direct
 HOST-SUFFIX,shulex.com,Direct
+HOST-SUFFIX,shumengsomate.com,Direct
 HOST-SUFFIX,shunjing.xin,Direct
 HOST-SUFFIX,shuqiandiqiu.com,Direct
 HOST-SUFFIX,shytkjgs.com,Direct
@@ -1214,6 +1220,7 @@ HOST-SUFFIX,szmtzd.com,Direct
 HOST-SUFFIX,sztopten.com,Direct
 HOST-SUFFIX,szyfyy.com,Direct
 HOST-SUFFIX,szyrtech.com,Direct
+HOST-SUFFIX,tadelove.com,Direct
 HOST-SUFFIX,taichuansmart.com,Direct
 HOST-SUFFIX,tailgdd.com,Direct
 HOST-SUFFIX,taiqp.com,Direct
@@ -1324,6 +1331,7 @@ HOST-SUFFIX,wanzd.com,Direct
 HOST-SUFFIX,warmheart.top,Direct
 HOST-SUFFIX,wawo.cc,Direct
 HOST-SUFFIX,we-stats.com,Direct
+HOST-SUFFIX,webchecks.site,Direct
 HOST-SUFFIX,webportal.top,Direct
 HOST-SUFFIX,webs.vc,Direct
 HOST-SUFFIX,weiguangshanyao.com,Direct

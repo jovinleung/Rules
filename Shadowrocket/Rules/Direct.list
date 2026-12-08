@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1729
+# 规则统计: 1737
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -237,6 +237,7 @@ DOMAIN-SUFFIX,9999jt.com
 DOMAIN-SUFFIX,a047.com
 DOMAIN-SUFFIX,a0d.top
 DOMAIN-SUFFIX,aaawz.cc
+DOMAIN-SUFFIX,abctimecdn.com
 DOMAIN-SUFFIX,abctougu.com
 DOMAIN-SUFFIX,acepanel.net
 DOMAIN-SUFFIX,acgdraw.com
@@ -363,6 +364,7 @@ DOMAIN-SUFFIX,ca-sinfusi.com
 DOMAIN-SUFFIX,calmate.cc
 DOMAIN-SUFFIX,canghaiip.com
 DOMAIN-SUFFIX,cangjie-lang.net
+DOMAIN-SUFFIX,cbge.top
 DOMAIN-SUFFIX,cbn.id
 DOMAIN-SUFFIX,cc-gateway.com
 DOMAIN-SUFFIX,cc.ink
@@ -498,6 +500,7 @@ DOMAIN-SUFFIX,ec766.com
 DOMAIN-SUFFIX,eceshi.com
 DOMAIN-SUFFIX,ectaiping.com
 DOMAIN-SUFFIX,edyr2ip7zg.com
+DOMAIN-SUFFIX,eetfo.com
 DOMAIN-SUFFIX,eezygoapi.com
 DOMAIN-SUFFIX,ehdjskx.com
 DOMAIN-SUFFIX,einfo-tech.com
@@ -760,6 +763,7 @@ DOMAIN-SUFFIX,ijdhend.com
 DOMAIN-SUFFIX,ijingyi.com
 DOMAIN-SUFFIX,ilucky.net
 DOMAIN-SUFFIX,imacos.top
+DOMAIN-SUFFIX,imhu.ink
 DOMAIN-SUFFIX,indeedpower.com
 DOMAIN-SUFFIX,inetlab.top
 DOMAIN-SUFFIX,inextos.com
@@ -1048,6 +1052,7 @@ DOMAIN-SUFFIX,pheicloud.com
 DOMAIN-SUFFIX,pianyuan.org
 DOMAIN-SUFFIX,piedaochuan.top
 DOMAIN-SUFFIX,pinshuxsw.com
+DOMAIN-SUFFIX,pistag.com
 DOMAIN-SUFFIX,pixcheese.com
 DOMAIN-SUFFIX,pjnoeru.top
 DOMAIN-SUFFIX,pkghund.com
@@ -1159,6 +1164,7 @@ DOMAIN-SUFFIX,shuangqingtech.com
 DOMAIN-SUFFIX,shuangxiumall.com
 DOMAIN-SUFFIX,shuinfo.com
 DOMAIN-SUFFIX,shulex.com
+DOMAIN-SUFFIX,shumengsomate.com
 DOMAIN-SUFFIX,shunjing.xin
 DOMAIN-SUFFIX,shuqiandiqiu.com
 DOMAIN-SUFFIX,shytkjgs.com
@@ -1214,6 +1220,7 @@ DOMAIN-SUFFIX,szmtzd.com
 DOMAIN-SUFFIX,sztopten.com
 DOMAIN-SUFFIX,szyfyy.com
 DOMAIN-SUFFIX,szyrtech.com
+DOMAIN-SUFFIX,tadelove.com
 DOMAIN-SUFFIX,taichuansmart.com
 DOMAIN-SUFFIX,tailgdd.com
 DOMAIN-SUFFIX,taiqp.com
@@ -1324,6 +1331,7 @@ DOMAIN-SUFFIX,wanzd.com
 DOMAIN-SUFFIX,warmheart.top
 DOMAIN-SUFFIX,wawo.cc
 DOMAIN-SUFFIX,we-stats.com
+DOMAIN-SUFFIX,webchecks.site
 DOMAIN-SUFFIX,webportal.top
 DOMAIN-SUFFIX,webs.vc
 DOMAIN-SUFFIX,weiguangshanyao.com

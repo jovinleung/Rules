@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1729
+# 规则统计: 1737
 
 no_resolve: true
 domain_set:
@@ -240,6 +240,7 @@ domain_suffix_set:
   - a047.com
   - a0d.top
   - aaawz.cc
+  - abctimecdn.com
   - abctougu.com
   - acepanel.net
   - acgdraw.com
@@ -366,6 +367,7 @@ domain_suffix_set:
   - calmate.cc
   - canghaiip.com
   - cangjie-lang.net
+  - cbge.top
   - cbn.id
   - cc-gateway.com
   - cc.ink
@@ -501,6 +503,7 @@ domain_suffix_set:
   - eceshi.com
   - ectaiping.com
   - edyr2ip7zg.com
+  - eetfo.com
   - eezygoapi.com
   - ehdjskx.com
   - einfo-tech.com
@@ -763,6 +766,7 @@ domain_suffix_set:
   - ijingyi.com
   - ilucky.net
   - imacos.top
+  - imhu.ink
   - indeedpower.com
   - inetlab.top
   - inextos.com
@@ -1051,6 +1055,7 @@ domain_suffix_set:
   - pianyuan.org
   - piedaochuan.top
   - pinshuxsw.com
+  - pistag.com
   - pixcheese.com
   - pjnoeru.top
   - pkghund.com
@@ -1162,6 +1167,7 @@ domain_suffix_set:
   - shuangxiumall.com
   - shuinfo.com
   - shulex.com
+  - shumengsomate.com
   - shunjing.xin
   - shuqiandiqiu.com
   - shytkjgs.com
@@ -1217,6 +1223,7 @@ domain_suffix_set:
   - sztopten.com
   - szyfyy.com
   - szyrtech.com
+  - tadelove.com
   - taichuansmart.com
   - tailgdd.com
   - taiqp.com
@@ -1327,6 +1334,7 @@ domain_suffix_set:
   - warmheart.top
   - wawo.cc
   - we-stats.com
+  - webchecks.site
   - webportal.top
   - webs.vc
   - weiguangshanyao.com

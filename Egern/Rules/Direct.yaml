@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1739
+# 规则统计: 1740
 
 no_resolve: true
 domain_set:
@@ -1508,6 +1508,7 @@ domain_suffix_set:
   - zhituwujie.com
   - zhixingyunke.com
   - zhongancloud.com
+  - zhongtmz.com
   - zhouyiy.com
   - zhu.today
   - zhytstudio.com

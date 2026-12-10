@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1740
+# 规则统计: 1748
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -214,6 +214,7 @@ DOMAIN-SUFFIX,77shuku.org
 DOMAIN-SUFFIX,7sef.com
 DOMAIN-SUFFIX,800686.xyz
 DOMAIN-SUFFIX,80168930.com
+DOMAIN-SUFFIX,80597668.com
 DOMAIN-SUFFIX,847ds.com
 DOMAIN-SUFFIX,85sc.com
 DOMAIN-SUFFIX,86656.net
@@ -229,6 +230,7 @@ DOMAIN-SUFFIX,8z8dlsjkn2.com
 DOMAIN-SUFFIX,900cha.com
 DOMAIN-SUFFIX,91biu.work
 DOMAIN-SUFFIX,91shenfan.com
+DOMAIN-SUFFIX,92431820.com
 DOMAIN-SUFFIX,975135.xyz
 DOMAIN-SUFFIX,97973399.com
 DOMAIN-SUFFIX,985hezi.com
@@ -546,6 +548,7 @@ DOMAIN-SUFFIX,flingtrainer.com
 DOMAIN-SUFFIX,fm-vip.com
 DOMAIN-SUFFIX,fnspeed.net
 DOMAIN-SUFFIX,fofuai.com
+DOMAIN-SUFFIX,fosunxcz.com
 DOMAIN-SUFFIX,founderyt.com
 DOMAIN-SUFFIX,fowep.com
 DOMAIN-SUFFIX,freetv.top
@@ -620,6 +623,7 @@ DOMAIN-SUFFIX,goofish.pro
 DOMAIN-SUFFIX,googletraveladservices.com
 DOMAIN-SUFFIX,googoc.com
 DOMAIN-SUFFIX,gootho.com
+DOMAIN-SUFFIX,gou.fan
 DOMAIN-SUFFIX,gpetrip.com
 DOMAIN-SUFFIX,gpgwx.com
 DOMAIN-SUFFIX,greennet-inc.com
@@ -835,6 +839,7 @@ DOMAIN-SUFFIX,kaipanhong.com
 DOMAIN-SUFFIX,kaiqi.xin
 DOMAIN-SUFFIX,kamhing.net
 DOMAIN-SUFFIX,kancaibao.com
+DOMAIN-SUFFIX,kanturj.com
 DOMAIN-SUFFIX,kanv7k.live
 DOMAIN-SUFFIX,kanxiquan.com
 DOMAIN-SUFFIX,kaspersky-labs.com
@@ -1100,6 +1105,7 @@ DOMAIN-SUFFIX,qjmotorlink.com
 DOMAIN-SUFFIX,qmeng.top
 DOMAIN-SUFFIX,qmpx.net
 DOMAIN-SUFFIX,qpe27.top
+DOMAIN-SUFFIX,qqzeng.com
 DOMAIN-SUFFIX,qswpt.com
 DOMAIN-SUFFIX,quanxinfu.com
 DOMAIN-SUFFIX,quanzhua.com
@@ -1207,6 +1213,7 @@ DOMAIN-SUFFIX,susudesu.com
 DOMAIN-SUFFIX,suto.top
 DOMAIN-SUFFIX,suu-fun.com
 DOMAIN-SUFFIX,suyur.com
+DOMAIN-SUFFIX,svenson.vip
 DOMAIN-SUFFIX,svyun.com
 DOMAIN-SUFFIX,sxdidc.com
 DOMAIN-SUFFIX,sxjd.ink
@@ -1404,6 +1411,7 @@ DOMAIN-SUFFIX,xinghaiwaimai.com
 DOMAIN-SUFFIX,xingmojs.com
 DOMAIN-SUFFIX,xingpaste.com
 DOMAIN-SUFFIX,xingyaozhilian.com
+DOMAIN-SUFFIX,xinjngtech.com
 DOMAIN-SUFFIX,xinstall.top
 DOMAIN-SUFFIX,xinxinlan.ink
 DOMAIN-SUFFIX,xinyonghome.com

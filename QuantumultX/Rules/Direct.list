@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1740
+# 规则统计: 1748
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -214,6 +214,7 @@ HOST-SUFFIX,77shuku.org,Direct
 HOST-SUFFIX,7sef.com,Direct
 HOST-SUFFIX,800686.xyz,Direct
 HOST-SUFFIX,80168930.com,Direct
+HOST-SUFFIX,80597668.com,Direct
 HOST-SUFFIX,847ds.com,Direct
 HOST-SUFFIX,85sc.com,Direct
 HOST-SUFFIX,86656.net,Direct
@@ -229,6 +230,7 @@ HOST-SUFFIX,8z8dlsjkn2.com,Direct
 HOST-SUFFIX,900cha.com,Direct
 HOST-SUFFIX,91biu.work,Direct
 HOST-SUFFIX,91shenfan.com,Direct
+HOST-SUFFIX,92431820.com,Direct
 HOST-SUFFIX,975135.xyz,Direct
 HOST-SUFFIX,97973399.com,Direct
 HOST-SUFFIX,985hezi.com,Direct
@@ -546,6 +548,7 @@ HOST-SUFFIX,flingtrainer.com,Direct
 HOST-SUFFIX,fm-vip.com,Direct
 HOST-SUFFIX,fnspeed.net,Direct
 HOST-SUFFIX,fofuai.com,Direct
+HOST-SUFFIX,fosunxcz.com,Direct
 HOST-SUFFIX,founderyt.com,Direct
 HOST-SUFFIX,fowep.com,Direct
 HOST-SUFFIX,freetv.top,Direct
@@ -620,6 +623,7 @@ HOST-SUFFIX,goofish.pro,Direct
 HOST-SUFFIX,googletraveladservices.com,Direct
 HOST-SUFFIX,googoc.com,Direct
 HOST-SUFFIX,gootho.com,Direct
+HOST-SUFFIX,gou.fan,Direct
 HOST-SUFFIX,gpetrip.com,Direct
 HOST-SUFFIX,gpgwx.com,Direct
 HOST-SUFFIX,greennet-inc.com,Direct
@@ -835,6 +839,7 @@ HOST-SUFFIX,kaipanhong.com,Direct
 HOST-SUFFIX,kaiqi.xin,Direct
 HOST-SUFFIX,kamhing.net,Direct
 HOST-SUFFIX,kancaibao.com,Direct
+HOST-SUFFIX,kanturj.com,Direct
 HOST-SUFFIX,kanv7k.live,Direct
 HOST-SUFFIX,kanxiquan.com,Direct
 HOST-SUFFIX,kaspersky-labs.com,Direct
@@ -1100,6 +1105,7 @@ HOST-SUFFIX,qjmotorlink.com,Direct
 HOST-SUFFIX,qmeng.top,Direct
 HOST-SUFFIX,qmpx.net,Direct
 HOST-SUFFIX,qpe27.top,Direct
+HOST-SUFFIX,qqzeng.com,Direct
 HOST-SUFFIX,qswpt.com,Direct
 HOST-SUFFIX,quanxinfu.com,Direct
 HOST-SUFFIX,quanzhua.com,Direct
@@ -1207,6 +1213,7 @@ HOST-SUFFIX,susudesu.com,Direct
 HOST-SUFFIX,suto.top,Direct
 HOST-SUFFIX,suu-fun.com,Direct
 HOST-SUFFIX,suyur.com,Direct
+HOST-SUFFIX,svenson.vip,Direct
 HOST-SUFFIX,svyun.com,Direct
 HOST-SUFFIX,sxdidc.com,Direct
 HOST-SUFFIX,sxjd.ink,Direct
@@ -1404,6 +1411,7 @@ HOST-SUFFIX,xinghaiwaimai.com,Direct
 HOST-SUFFIX,xingmojs.com,Direct
 HOST-SUFFIX,xingpaste.com,Direct
 HOST-SUFFIX,xingyaozhilian.com,Direct
+HOST-SUFFIX,xinjngtech.com,Direct
 HOST-SUFFIX,xinstall.top,Direct
 HOST-SUFFIX,xinxinlan.ink,Direct
 HOST-SUFFIX,xinyonghome.com,Direct

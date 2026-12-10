@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1740
+# 规则统计: 1748
 
 no_resolve: true
 domain_set:
@@ -217,6 +217,7 @@ domain_suffix_set:
   - 7sef.com
   - 800686.xyz
   - 80168930.com
+  - 80597668.com
   - 847ds.com
   - 85sc.com
   - 86656.net
@@ -232,6 +233,7 @@ domain_suffix_set:
   - 900cha.com
   - 91biu.work
   - 91shenfan.com
+  - 92431820.com
   - 975135.xyz
   - 97973399.com
   - 985hezi.com
@@ -549,6 +551,7 @@ domain_suffix_set:
   - fm-vip.com
   - fnspeed.net
   - fofuai.com
+  - fosunxcz.com
   - founderyt.com
   - fowep.com
   - freetv.top
@@ -623,6 +626,7 @@ domain_suffix_set:
   - googletraveladservices.com
   - googoc.com
   - gootho.com
+  - gou.fan
   - gpetrip.com
   - gpgwx.com
   - greennet-inc.com
@@ -838,6 +842,7 @@ domain_suffix_set:
   - kaiqi.xin
   - kamhing.net
   - kancaibao.com
+  - kanturj.com
   - kanv7k.live
   - kanxiquan.com
   - kaspersky-labs.com
@@ -1103,6 +1108,7 @@ domain_suffix_set:
   - qmeng.top
   - qmpx.net
   - qpe27.top
+  - qqzeng.com
   - qswpt.com
   - quanxinfu.com
   - quanzhua.com
@@ -1210,6 +1216,7 @@ domain_suffix_set:
   - suto.top
   - suu-fun.com
   - suyur.com
+  - svenson.vip
   - svyun.com
   - sxdidc.com
   - sxjd.ink
@@ -1407,6 +1414,7 @@ domain_suffix_set:
   - xingmojs.com
   - xingpaste.com
   - xingyaozhilian.com
+  - xinjngtech.com
   - xinstall.top
   - xinxinlan.ink
   - xinyonghome.com

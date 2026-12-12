@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1748
+# 规则统计: 1780
 
 no_resolve: true
 domain_set:
@@ -157,6 +157,7 @@ domain_suffix_set:
   - 1panel.dev
   - 204cloud.com
   - 225284.xyz
+  - 23hh.la
   - 25mao.com
   - 264788.xyz
   - 26531313.com
@@ -180,6 +181,7 @@ domain_suffix_set:
   - 43645202.com
   - 4399zmxy.com
   - 44nc.com
+  - 477zw3.com
   - 4942.cc
   - 4kgj.com
   - 4kzn.cc
@@ -209,6 +211,7 @@ domain_suffix_set:
   - 6z2h1lycfw.cc
   - 71.am
   - 7189099.com
+  - 73401839.com
   - 737698.xyz
   - 757abc.com
   - 77505113.com
@@ -276,6 +279,7 @@ domain_suffix_set:
   - aisnogames.com
   - aistudio-app.com
   - aitongqian.com
+  - aixiashu.la
   - aiyohoo.com
   - akamaihd.net
   - akamaized.net
@@ -406,6 +410,7 @@ domain_suffix_set:
   - chinatle.com
   - chixiatech.com
   - chocolateswap.com
+  - chuangke.tv
   - chuguansmart.com
   - chujingapp.com
   - chushi.cool
@@ -479,6 +484,7 @@ domain_suffix_set:
   - divoiotcloud.com
   - diyiedu.com
   - dldcsj.com
+  - dmwxc.cc
   - dnshe.com
   - doc110.com
   - docker.1panel.live
@@ -494,6 +500,7 @@ domain_suffix_set:
   - dtinsure.com
   - dtproj.top
   - dushe1.app
+  - duswx.com
   - dw2.co
   - dw8.co
   - dw9.co
@@ -686,6 +693,7 @@ domain_suffix_set:
   - hdbz.net
   - hdcm00.com
   - heifeichixu.com
+  - heiliao.com
   - hexieark.com
   - hexiny.com
   - heysida.com
@@ -729,6 +737,7 @@ domain_suffix_set:
   - huajian.ink
   - huangguoai.ai
   - huangyusz.space
+  - huaya.cc
   - hub.crdz.gq
   - hub.gitmirror.com
   - hub.rat.dev
@@ -810,16 +819,19 @@ domain_suffix_set:
   - jiaoyanyun.com
   - jieyoutsg.com
   - jieyunwangluokeji.com
+  - jijia-co.com
   - jiliuwang.net
   - jinbizhihui.com
   - jingheiot.com
   - jingxi-wl.com
   - jinsan168.com
+  - jinshida2025.com
   - jinzanzan.com
   - jiqw.com
   - jjwer.com
   - jjzyy.org
   - jkgeek.com
+  - jmlldsc.com
   - jnsjz.com
   - jqcha.com
   - jsj.top
@@ -865,6 +877,7 @@ domain_suffix_set:
   - koebpmhcce.com
   - kuaicha888.com
   - kudashi.com
+  - kukecun.com
   - kukongjian.com
   - kuktxu.com
   - kuleu.com
@@ -881,6 +894,7 @@ domain_suffix_set:
   - leadweigh.com
   - leelen.com
   - letaoedu.com
+  - letnovel3.com
   - leux.net
   - lezuan6.com
   - lfdapengu.com
@@ -890,6 +904,7 @@ domain_suffix_set:
   - liangyuji.com
   - libtv.com
   - lightmake.site
+  - limaogushi.com
   - linka2a.net
   - linkcircle.net
   - linkease.net
@@ -909,6 +924,7 @@ domain_suffix_set:
   - loveutips.com
   - lsbj365.com
   - lsposed.zip
+  - ltxs.la
   - lty02.com
   - lucky.gd
   - lujiangct.top
@@ -1060,6 +1076,7 @@ domain_suffix_set:
   - pheicloud.com
   - pianyuan.org
   - piedaochuan.top
+  - pinshuke1.com
   - pinshuxsw.com
   - pistag.com
   - pixcheese.com
@@ -1090,6 +1107,7 @@ domain_suffix_set:
   - pvz1.com
   - pwithe.com
   - pziqna.net
+  - qbmfxs.com
   - qdgsny.com
   - qianfan.app
   - qiankunshopping.com
@@ -1165,14 +1183,19 @@ domain_suffix_set:
   - share123.top
   - shccywlkj.xyz
   - shemen365.com
+  - shenshuzw.info
+  - shenshuzw.net
   - shenzhendongwei.com
   - shineacc.com
   - shirui3.com
   - shrxnet.com
   - shsw.top
+  - shu009.com
   - shuangqingtech.com
   - shuangxiumall.com
+  - shubang.net
   - shuinfo.com
+  - shukuge.info
   - shulex.com
   - shumengsomate.com
   - shunjing.xin
@@ -1182,6 +1205,7 @@ domain_suffix_set:
   - sisiim.com
   - sixloy428.top
   - sjchess.com
+  - sjshuku.com
   - sjyywy.com
   - skktec.com
   - sksight.com
@@ -1196,6 +1220,7 @@ domain_suffix_set:
   - sofan.in
   - sollin.top
   - soofun.online
+  - sososhu.com
   - soulteary.com
   - spisec.com
   - spst1.com
@@ -1348,6 +1373,7 @@ domain_suffix_set:
   - webs.vc
   - weiguangshanyao.com
   - weixinpcs.com
+  - wenxue88.com
   - wenyi188.com
   - wera.eu.org
   - weshape3d.com
@@ -1379,11 +1405,14 @@ domain_suffix_set:
   - wxdw.top
   - wyswgb.com
   - x-gpu.com
+  - x23wxw6.com
   - x86pi.com
   - xaippc.com
   - xbcloudprint.com
   - xbgjw.com
+  - xbiquwk.com
   - xboxfan.com
+  - xddxs.info
   - xdqtech.com
   - xdtool.com
   - xesabc.com
@@ -1435,6 +1464,7 @@ domain_suffix_set:
   - xn--vhqr42drhf5k7b.com
   - xn--zfru1ggxt.fun
   - xopenbeta.com
+  - xuanhuange.info
   - xuanyuancode.com
   - xuepaipai.com
   - xuyuanyi.com
@@ -1451,6 +1481,7 @@ domain_suffix_set:
   - ychpt.com
   - ycjintou.com
   - ycoo.net
+  - ycpw1chbvb.com
   - ycyct.com
   - ydayc.com
   - ydxian.xyz
@@ -1464,6 +1495,7 @@ domain_suffix_set:
   - yibanbianji.com
   - yicaiykt.com
   - yikeapi.com
+  - yilihui.com
   - yingshi.dog
   - yinuofuli.com
   - yishares.com

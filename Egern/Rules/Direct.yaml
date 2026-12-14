@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1780
+# 规则统计: 1786
 
 no_resolve: true
 domain_set:
@@ -151,7 +151,9 @@ domain_suffix_set:
   - 14590562.com
   - 153532.com
   - 16688.store
+  - 17227877.com
   - 17van.com
+  - 18927710.com
   - 1996999.xyz
   - 1o057bolbb.com
   - 1panel.dev
@@ -267,6 +269,7 @@ domain_suffix_set:
   - agentkey.app
   - agentscope.io
   - agi2rjr.cc
+  - ahao.sale
   - ahlt10010.com
   - aibeike.com
   - aibox.eu.org
@@ -303,6 +306,7 @@ domain_suffix_set:
   - aocdisplays.com
   - aoxox.com
   - ap-leasing.com
+  - apicx.asia
   - apm-log-upload-os.hoyoverse.com
   - appracle.com
   - aqtwwx.net
@@ -806,6 +810,7 @@ domain_suffix_set:
   - itptg.com
   - itui.cc
   - iya365.com
+  - jahwaec.com
   - jbsy20riz9.com
   - jduoduo.com
   - jfjt.cc
@@ -1041,6 +1046,7 @@ domain_suffix_set:
   - oceando.cloud
   - oemdss.com
   - ohdnhxj.com
+  - oiapi.net
   - ok321.top
   - omq.cc
   - onebuygz.com

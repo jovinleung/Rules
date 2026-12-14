@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1780
+# 规则统计: 1786
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -148,7 +148,9 @@ HOST-SUFFIX,1335273.com,Direct
 HOST-SUFFIX,14590562.com,Direct
 HOST-SUFFIX,153532.com,Direct
 HOST-SUFFIX,16688.store,Direct
+HOST-SUFFIX,17227877.com,Direct
 HOST-SUFFIX,17van.com,Direct
+HOST-SUFFIX,18927710.com,Direct
 HOST-SUFFIX,1996999.xyz,Direct
 HOST-SUFFIX,1o057bolbb.com,Direct
 HOST-SUFFIX,1panel.dev,Direct
@@ -264,6 +266,7 @@ HOST-SUFFIX,agag.pp.ua,Direct
 HOST-SUFFIX,agentkey.app,Direct
 HOST-SUFFIX,agentscope.io,Direct
 HOST-SUFFIX,agi2rjr.cc,Direct
+HOST-SUFFIX,ahao.sale,Direct
 HOST-SUFFIX,ahlt10010.com,Direct
 HOST-SUFFIX,aibeike.com,Direct
 HOST-SUFFIX,aibox.eu.org,Direct
@@ -300,6 +303,7 @@ HOST-SUFFIX,aoc.com,Direct
 HOST-SUFFIX,aocdisplays.com,Direct
 HOST-SUFFIX,aoxox.com,Direct
 HOST-SUFFIX,ap-leasing.com,Direct
+HOST-SUFFIX,apicx.asia,Direct
 HOST-SUFFIX,apm-log-upload-os.hoyoverse.com,Direct
 HOST-SUFFIX,appracle.com,Direct
 HOST-SUFFIX,aqtwwx.net,Direct
@@ -803,6 +807,7 @@ HOST-SUFFIX,istoreos.com,Direct
 HOST-SUFFIX,itptg.com,Direct
 HOST-SUFFIX,itui.cc,Direct
 HOST-SUFFIX,iya365.com,Direct
+HOST-SUFFIX,jahwaec.com,Direct
 HOST-SUFFIX,jbsy20riz9.com,Direct
 HOST-SUFFIX,jduoduo.com,Direct
 HOST-SUFFIX,jfjt.cc,Direct
@@ -1038,6 +1043,7 @@ HOST-SUFFIX,oath.com,Direct
 HOST-SUFFIX,oceando.cloud,Direct
 HOST-SUFFIX,oemdss.com,Direct
 HOST-SUFFIX,ohdnhxj.com,Direct
+HOST-SUFFIX,oiapi.net,Direct
 HOST-SUFFIX,ok321.top,Direct
 HOST-SUFFIX,omq.cc,Direct
 HOST-SUFFIX,onebuygz.com,Direct

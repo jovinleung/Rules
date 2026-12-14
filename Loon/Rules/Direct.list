@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1780
+# 规则统计: 1786
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -148,7 +148,9 @@ DOMAIN-SUFFIX,1335273.com
 DOMAIN-SUFFIX,14590562.com
 DOMAIN-SUFFIX,153532.com
 DOMAIN-SUFFIX,16688.store
+DOMAIN-SUFFIX,17227877.com
 DOMAIN-SUFFIX,17van.com
+DOMAIN-SUFFIX,18927710.com
 DOMAIN-SUFFIX,1996999.xyz
 DOMAIN-SUFFIX,1o057bolbb.com
 DOMAIN-SUFFIX,1panel.dev
@@ -264,6 +266,7 @@ DOMAIN-SUFFIX,agag.pp.ua
 DOMAIN-SUFFIX,agentkey.app
 DOMAIN-SUFFIX,agentscope.io
 DOMAIN-SUFFIX,agi2rjr.cc
+DOMAIN-SUFFIX,ahao.sale
 DOMAIN-SUFFIX,ahlt10010.com
 DOMAIN-SUFFIX,aibeike.com
 DOMAIN-SUFFIX,aibox.eu.org
@@ -300,6 +303,7 @@ DOMAIN-SUFFIX,aoc.com
 DOMAIN-SUFFIX,aocdisplays.com
 DOMAIN-SUFFIX,aoxox.com
 DOMAIN-SUFFIX,ap-leasing.com
+DOMAIN-SUFFIX,apicx.asia
 DOMAIN-SUFFIX,apm-log-upload-os.hoyoverse.com
 DOMAIN-SUFFIX,appracle.com
 DOMAIN-SUFFIX,aqtwwx.net
@@ -803,6 +807,7 @@ DOMAIN-SUFFIX,istoreos.com
 DOMAIN-SUFFIX,itptg.com
 DOMAIN-SUFFIX,itui.cc
 DOMAIN-SUFFIX,iya365.com
+DOMAIN-SUFFIX,jahwaec.com
 DOMAIN-SUFFIX,jbsy20riz9.com
 DOMAIN-SUFFIX,jduoduo.com
 DOMAIN-SUFFIX,jfjt.cc
@@ -1038,6 +1043,7 @@ DOMAIN-SUFFIX,oath.com
 DOMAIN-SUFFIX,oceando.cloud
 DOMAIN-SUFFIX,oemdss.com
 DOMAIN-SUFFIX,ohdnhxj.com
+DOMAIN-SUFFIX,oiapi.net
 DOMAIN-SUFFIX,ok321.top
 DOMAIN-SUFFIX,omq.cc
 DOMAIN-SUFFIX,onebuygz.com

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1786
+# 规则统计: 1788
 
 no_resolve: true
 domain_set:
@@ -1370,6 +1370,7 @@ domain_suffix_set:
   - vv1865.com
   - vvhan.com
   - wallecube.com
+  - wanxinggames.com
   - wanzd.com
   - warmheart.top
   - wawo.cc
@@ -1500,6 +1501,7 @@ domain_suffix_set:
   - yi-ll.com
   - yibanbianji.com
   - yicaiykt.com
+  - yifanera.com
   - yikeapi.com
   - yilihui.com
   - yingshi.dog

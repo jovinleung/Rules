@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1786
+# 规则统计: 1788
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -1367,6 +1367,7 @@ DOMAIN-SUFFIX,vtools.online
 DOMAIN-SUFFIX,vv1865.com
 DOMAIN-SUFFIX,vvhan.com
 DOMAIN-SUFFIX,wallecube.com
+DOMAIN-SUFFIX,wanxinggames.com
 DOMAIN-SUFFIX,wanzd.com
 DOMAIN-SUFFIX,warmheart.top
 DOMAIN-SUFFIX,wawo.cc
@@ -1497,6 +1498,7 @@ DOMAIN-SUFFIX,yhxjkj.top
 DOMAIN-SUFFIX,yi-ll.com
 DOMAIN-SUFFIX,yibanbianji.com
 DOMAIN-SUFFIX,yicaiykt.com
+DOMAIN-SUFFIX,yifanera.com
 DOMAIN-SUFFIX,yikeapi.com
 DOMAIN-SUFFIX,yilihui.com
 DOMAIN-SUFFIX,yingshi.dog

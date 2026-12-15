@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1786
+# 规则统计: 1788
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -1367,6 +1367,7 @@ HOST-SUFFIX,vtools.online,Direct
 HOST-SUFFIX,vv1865.com,Direct
 HOST-SUFFIX,vvhan.com,Direct
 HOST-SUFFIX,wallecube.com,Direct
+HOST-SUFFIX,wanxinggames.com,Direct
 HOST-SUFFIX,wanzd.com,Direct
 HOST-SUFFIX,warmheart.top,Direct
 HOST-SUFFIX,wawo.cc,Direct
@@ -1497,6 +1498,7 @@ HOST-SUFFIX,yhxjkj.top,Direct
 HOST-SUFFIX,yi-ll.com,Direct
 HOST-SUFFIX,yibanbianji.com,Direct
 HOST-SUFFIX,yicaiykt.com,Direct
+HOST-SUFFIX,yifanera.com,Direct
 HOST-SUFFIX,yikeapi.com,Direct
 HOST-SUFFIX,yilihui.com,Direct
 HOST-SUFFIX,yingshi.dog,Direct

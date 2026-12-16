@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1788
+# 规则统计: 1792
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -695,6 +695,7 @@ DOMAIN-SUFFIX,hdbz.net
 DOMAIN-SUFFIX,hdcm00.com
 DOMAIN-SUFFIX,heifeichixu.com
 DOMAIN-SUFFIX,heiliao.com
+DOMAIN-SUFFIX,hellotalk.com
 DOMAIN-SUFFIX,hexieark.com
 DOMAIN-SUFFIX,hexiny.com
 DOMAIN-SUFFIX,heysida.com
@@ -725,6 +726,7 @@ DOMAIN-SUFFIX,houwei-tech.com
 DOMAIN-SUFFIX,hoyoget.com
 DOMAIN-SUFFIX,hpr7e.top
 DOMAIN-SUFFIX,hprtupgrade.com
+DOMAIN-SUFFIX,hqbsh.com
 DOMAIN-SUFFIX,hrhgstock.com
 DOMAIN-SUFFIX,hsbc.com.hk
 DOMAIN-SUFFIX,hsdxdl.com
@@ -752,6 +754,7 @@ DOMAIN-SUFFIX,hwbim.com
 DOMAIN-SUFFIX,hwjianmo.com
 DOMAIN-SUFFIX,hwwlyz.com
 DOMAIN-SUFFIX,hwzuku.com
+DOMAIN-SUFFIX,hx0.store
 DOMAIN-SUFFIX,hxzhyl.com
 DOMAIN-SUFFIX,hybiome.com
 DOMAIN-SUFFIX,hzhuanen.top
@@ -779,6 +782,7 @@ DOMAIN-SUFFIX,iflytck.com
 DOMAIN-SUFFIX,igpsport.com
 DOMAIN-SUFFIX,ijdhend.com
 DOMAIN-SUFFIX,ijingyi.com
+DOMAIN-SUFFIX,ikuns.top
 DOMAIN-SUFFIX,ilucky.net
 DOMAIN-SUFFIX,imacos.top
 DOMAIN-SUFFIX,imhu.ink

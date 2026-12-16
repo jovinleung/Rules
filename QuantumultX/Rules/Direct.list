@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1788
+# 规则统计: 1792
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -695,6 +695,7 @@ HOST-SUFFIX,hdbz.net,Direct
 HOST-SUFFIX,hdcm00.com,Direct
 HOST-SUFFIX,heifeichixu.com,Direct
 HOST-SUFFIX,heiliao.com,Direct
+HOST-SUFFIX,hellotalk.com,Direct
 HOST-SUFFIX,hexieark.com,Direct
 HOST-SUFFIX,hexiny.com,Direct
 HOST-SUFFIX,heysida.com,Direct
@@ -725,6 +726,7 @@ HOST-SUFFIX,houwei-tech.com,Direct
 HOST-SUFFIX,hoyoget.com,Direct
 HOST-SUFFIX,hpr7e.top,Direct
 HOST-SUFFIX,hprtupgrade.com,Direct
+HOST-SUFFIX,hqbsh.com,Direct
 HOST-SUFFIX,hrhgstock.com,Direct
 HOST-SUFFIX,hsbc.com.hk,Direct
 HOST-SUFFIX,hsdxdl.com,Direct
@@ -752,6 +754,7 @@ HOST-SUFFIX,hwbim.com,Direct
 HOST-SUFFIX,hwjianmo.com,Direct
 HOST-SUFFIX,hwwlyz.com,Direct
 HOST-SUFFIX,hwzuku.com,Direct
+HOST-SUFFIX,hx0.store,Direct
 HOST-SUFFIX,hxzhyl.com,Direct
 HOST-SUFFIX,hybiome.com,Direct
 HOST-SUFFIX,hzhuanen.top,Direct
@@ -779,6 +782,7 @@ HOST-SUFFIX,iflytck.com,Direct
 HOST-SUFFIX,igpsport.com,Direct
 HOST-SUFFIX,ijdhend.com,Direct
 HOST-SUFFIX,ijingyi.com,Direct
+HOST-SUFFIX,ikuns.top,Direct
 HOST-SUFFIX,ilucky.net,Direct
 HOST-SUFFIX,imacos.top,Direct
 HOST-SUFFIX,imhu.ink,Direct

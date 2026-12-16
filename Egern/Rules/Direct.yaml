@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1788
+# 规则统计: 1792
 
 no_resolve: true
 domain_set:
@@ -698,6 +698,7 @@ domain_suffix_set:
   - hdcm00.com
   - heifeichixu.com
   - heiliao.com
+  - hellotalk.com
   - hexieark.com
   - hexiny.com
   - heysida.com
@@ -728,6 +729,7 @@ domain_suffix_set:
   - hoyoget.com
   - hpr7e.top
   - hprtupgrade.com
+  - hqbsh.com
   - hrhgstock.com
   - hsbc.com.hk
   - hsdxdl.com
@@ -755,6 +757,7 @@ domain_suffix_set:
   - hwjianmo.com
   - hwwlyz.com
   - hwzuku.com
+  - hx0.store
   - hxzhyl.com
   - hybiome.com
   - hzhuanen.top
@@ -782,6 +785,7 @@ domain_suffix_set:
   - igpsport.com
   - ijdhend.com
   - ijingyi.com
+  - ikuns.top
   - ilucky.net
   - imacos.top
   - imhu.ink

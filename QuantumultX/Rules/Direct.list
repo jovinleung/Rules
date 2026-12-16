@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1792
+# 规则统计: 1795
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -163,6 +163,7 @@ HOST-SUFFIX,26531313.com,Direct
 HOST-SUFFIX,2mcnxs.cc,Direct
 HOST-SUFFIX,33442805.com,Direct
 HOST-SUFFIX,34619481.com,Direct
+HOST-SUFFIX,360caigoubang.com,Direct
 HOST-SUFFIX,360luxiang.com,Direct
 HOST-SUFFIX,365ting.com,Direct
 HOST-SUFFIX,365wp.top,Direct
@@ -414,6 +415,7 @@ HOST-SUFFIX,chocolateswap.com,Direct
 HOST-SUFFIX,chuangke.tv,Direct
 HOST-SUFFIX,chuguansmart.com,Direct
 HOST-SUFFIX,chujingapp.com,Direct
+HOST-SUFFIX,chujingservice.com,Direct
 HOST-SUFFIX,chushi.cool,Direct
 HOST-SUFFIX,chyqaq.online,Direct
 HOST-SUFFIX,ciallo.party,Direct
@@ -533,6 +535,7 @@ HOST-SUFFIX,eye4cloud.com,Direct
 HOST-SUFFIX,eyosc.com,Direct
 HOST-SUFFIX,f691ax6.cc,Direct
 HOST-SUFFIX,faka163.com,Direct
+HOST-SUFFIX,faramita.cloud,Direct
 HOST-SUFFIX,fastify.cc,Direct
 HOST-SUFFIX,fb71ef91e1014.beer,Direct
 HOST-SUFFIX,fdfinvoice.com,Direct

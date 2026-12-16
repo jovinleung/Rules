@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1792
+# 规则统计: 1795
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -163,6 +163,7 @@ DOMAIN-SUFFIX,26531313.com
 DOMAIN-SUFFIX,2mcnxs.cc
 DOMAIN-SUFFIX,33442805.com
 DOMAIN-SUFFIX,34619481.com
+DOMAIN-SUFFIX,360caigoubang.com
 DOMAIN-SUFFIX,360luxiang.com
 DOMAIN-SUFFIX,365ting.com
 DOMAIN-SUFFIX,365wp.top
@@ -414,6 +415,7 @@ DOMAIN-SUFFIX,chocolateswap.com
 DOMAIN-SUFFIX,chuangke.tv
 DOMAIN-SUFFIX,chuguansmart.com
 DOMAIN-SUFFIX,chujingapp.com
+DOMAIN-SUFFIX,chujingservice.com
 DOMAIN-SUFFIX,chushi.cool
 DOMAIN-SUFFIX,chyqaq.online
 DOMAIN-SUFFIX,ciallo.party
@@ -533,6 +535,7 @@ DOMAIN-SUFFIX,eye4cloud.com
 DOMAIN-SUFFIX,eyosc.com
 DOMAIN-SUFFIX,f691ax6.cc
 DOMAIN-SUFFIX,faka163.com
+DOMAIN-SUFFIX,faramita.cloud
 DOMAIN-SUFFIX,fastify.cc
 DOMAIN-SUFFIX,fb71ef91e1014.beer
 DOMAIN-SUFFIX,fdfinvoice.com

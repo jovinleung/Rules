@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1799
+# 规则统计: 1800
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -438,6 +438,7 @@ DOMAIN-SUFFIX,cocav.com
 DOMAIN-SUFFIX,code-relay.com
 DOMAIN-SUFFIX,code.fun
 DOMAIN-SUFFIX,codeloop.top
+DOMAIN-SUFFIX,codetree.top
 DOMAIN-SUFFIX,coffee-iot.com
 DOMAIN-SUFFIX,cone-x.com
 DOMAIN-SUFFIX,congmiqq.com

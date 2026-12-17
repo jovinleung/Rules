@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1795
+# 规则统计: 1798
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -904,6 +904,7 @@ HOST-SUFFIX,leadweigh.com,Direct
 HOST-SUFFIX,leelen.com,Direct
 HOST-SUFFIX,letaoedu.com,Direct
 HOST-SUFFIX,letnovel3.com,Direct
+HOST-SUFFIX,leux.cc,Direct
 HOST-SUFFIX,leux.net,Direct
 HOST-SUFFIX,lezuan6.com,Direct
 HOST-SUFFIX,lfdapengu.com,Direct
@@ -1282,6 +1283,7 @@ HOST-SUFFIX,tcp.mk,Direct
 HOST-SUFFIX,tcp.pub,Direct
 HOST-SUFFIX,tcp5.com,Direct
 HOST-SUFFIX,tcy365.net,Direct
+HOST-SUFFIX,tdp.fan,Direct
 HOST-SUFFIX,tdrgame.top,Direct
 HOST-SUFFIX,teoyouth.com,Direct
 HOST-SUFFIX,terra-master.com,Direct
@@ -1327,6 +1329,7 @@ HOST-SUFFIX,ts3.ink,Direct
 HOST-SUFFIX,ttcl.top,Direct
 HOST-SUFFIX,ttshitu.com,Direct
 HOST-SUFFIX,tualatin.club,Direct
+HOST-SUFFIX,tuihaowu.com,Direct
 HOST-SUFFIX,tulipsport.com,Direct
 HOST-SUFFIX,tumukaoyan.com,Direct
 HOST-SUFFIX,tuxing.art,Direct

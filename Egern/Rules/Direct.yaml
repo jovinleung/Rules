@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1795
+# 规则统计: 1798
 
 no_resolve: true
 domain_set:
@@ -907,6 +907,7 @@ domain_suffix_set:
   - leelen.com
   - letaoedu.com
   - letnovel3.com
+  - leux.cc
   - leux.net
   - lezuan6.com
   - lfdapengu.com
@@ -1285,6 +1286,7 @@ domain_suffix_set:
   - tcp.pub
   - tcp5.com
   - tcy365.net
+  - tdp.fan
   - tdrgame.top
   - teoyouth.com
   - terra-master.com
@@ -1330,6 +1332,7 @@ domain_suffix_set:
   - ttcl.top
   - ttshitu.com
   - tualatin.club
+  - tuihaowu.com
   - tulipsport.com
   - tumukaoyan.com
   - tuxing.art

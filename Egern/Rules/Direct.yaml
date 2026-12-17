@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1798
+# 规则统计: 1799
 
 no_resolve: true
 domain_set:
@@ -430,6 +430,7 @@ domain_suffix_set:
   - clivia.fun
   - cloudllll.com
   - cloudseekr.com
+  - cloudservice.games
   - cmbc.run
   - cmhk.com
   - cmrh.com

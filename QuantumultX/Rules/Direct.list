@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1798
+# 规则统计: 1799
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -427,6 +427,7 @@ HOST-SUFFIX,claisly.com,Direct
 HOST-SUFFIX,clivia.fun,Direct
 HOST-SUFFIX,cloudllll.com,Direct
 HOST-SUFFIX,cloudseekr.com,Direct
+HOST-SUFFIX,cloudservice.games,Direct
 HOST-SUFFIX,cmbc.run,Direct
 HOST-SUFFIX,cmhk.com,Direct
 HOST-SUFFIX,cmrh.com,Direct

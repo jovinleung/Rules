@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1803
+# 规则统计: 1804
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -558,6 +558,7 @@ HOST-SUFFIX,fhendj.com,Direct
 HOST-SUFFIX,fileball.app,Direct
 HOST-SUFFIX,fileh.xyz,Direct
 HOST-SUFFIX,filej.xyz,Direct
+HOST-SUFFIX,fileshider.com,Direct
 HOST-SUFFIX,fitkingshop.com,Direct
 HOST-SUFFIX,fjdejing.com,Direct
 HOST-SUFFIX,fjpit.com,Direct

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1803
+# 规则统计: 1804
 
 no_resolve: true
 domain_set:
@@ -561,6 +561,7 @@ domain_suffix_set:
   - fileball.app
   - fileh.xyz
   - filej.xyz
+  - fileshider.com
   - fitkingshop.com
   - fjdejing.com
   - fjpit.com

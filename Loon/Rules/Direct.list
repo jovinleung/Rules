@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1803
+# 规则统计: 1804
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -558,6 +558,7 @@ DOMAIN-SUFFIX,fhendj.com
 DOMAIN-SUFFIX,fileball.app
 DOMAIN-SUFFIX,fileh.xyz
 DOMAIN-SUFFIX,filej.xyz
+DOMAIN-SUFFIX,fileshider.com
 DOMAIN-SUFFIX,fitkingshop.com
 DOMAIN-SUFFIX,fjdejing.com
 DOMAIN-SUFFIX,fjpit.com

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1800
+# 规则统计: 1803
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -423,6 +423,7 @@ HOST-SUFFIX,cilikongjian.com,Direct
 HOST-SUFFIX,cilizhai.net,Direct
 HOST-SUFFIX,cindy.app,Direct
 HOST-SUFFIX,ciyuancenter.cc,Direct
+HOST-SUFFIX,ckbf88.com,Direct
 HOST-SUFFIX,claisly.com,Direct
 HOST-SUFFIX,clivia.fun,Direct
 HOST-SUFFIX,cloudllll.com,Direct
@@ -1078,6 +1079,7 @@ HOST-SUFFIX,p01.epsonconnect.com,Direct
 HOST-SUFFIX,packertec.com,Direct
 HOST-SUFFIX,paijitang.com,Direct
 HOST-SUFFIX,pailedi.com,Direct
+HOST-SUFFIX,panel-tag.com,Direct
 HOST-SUFFIX,panjue.com,Direct
 HOST-SUFFIX,panso.vip,Direct
 HOST-SUFFIX,paojiaoyun.com,Direct
@@ -1225,6 +1227,7 @@ HOST-SUFFIX,sksight.com,Direct
 HOST-SUFFIX,skxvc.com,Direct
 HOST-SUFFIX,skyts.net,Direct
 HOST-SUFFIX,smartbed.ink,Direct
+HOST-SUFFIX,smartpanle.com,Direct
 HOST-SUFFIX,smartryan.com,Direct
 HOST-SUFFIX,smw9t0a.cc,Direct
 HOST-SUFFIX,snfox.com,Direct

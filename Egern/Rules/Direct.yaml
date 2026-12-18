@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1800
+# 规则统计: 1803
 
 no_resolve: true
 domain_set:
@@ -426,6 +426,7 @@ domain_suffix_set:
   - cilizhai.net
   - cindy.app
   - ciyuancenter.cc
+  - ckbf88.com
   - claisly.com
   - clivia.fun
   - cloudllll.com
@@ -1081,6 +1082,7 @@ domain_suffix_set:
   - packertec.com
   - paijitang.com
   - pailedi.com
+  - panel-tag.com
   - panjue.com
   - panso.vip
   - paojiaoyun.com
@@ -1228,6 +1230,7 @@ domain_suffix_set:
   - skxvc.com
   - skyts.net
   - smartbed.ink
+  - smartpanle.com
   - smartryan.com
   - smw9t0a.cc
   - snfox.com

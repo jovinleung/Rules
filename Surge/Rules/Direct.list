@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1800
+# 规则统计: 1803
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -423,6 +423,7 @@ DOMAIN-SUFFIX,cilikongjian.com
 DOMAIN-SUFFIX,cilizhai.net
 DOMAIN-SUFFIX,cindy.app
 DOMAIN-SUFFIX,ciyuancenter.cc
+DOMAIN-SUFFIX,ckbf88.com
 DOMAIN-SUFFIX,claisly.com
 DOMAIN-SUFFIX,clivia.fun
 DOMAIN-SUFFIX,cloudllll.com
@@ -1078,6 +1079,7 @@ DOMAIN-SUFFIX,p01.epsonconnect.com
 DOMAIN-SUFFIX,packertec.com
 DOMAIN-SUFFIX,paijitang.com
 DOMAIN-SUFFIX,pailedi.com
+DOMAIN-SUFFIX,panel-tag.com
 DOMAIN-SUFFIX,panjue.com
 DOMAIN-SUFFIX,panso.vip
 DOMAIN-SUFFIX,paojiaoyun.com
@@ -1225,6 +1227,7 @@ DOMAIN-SUFFIX,sksight.com
 DOMAIN-SUFFIX,skxvc.com
 DOMAIN-SUFFIX,skyts.net
 DOMAIN-SUFFIX,smartbed.ink
+DOMAIN-SUFFIX,smartpanle.com
 DOMAIN-SUFFIX,smartryan.com
 DOMAIN-SUFFIX,smw9t0a.cc
 DOMAIN-SUFFIX,snfox.com

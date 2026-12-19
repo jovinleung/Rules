@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1804
+# 规则统计: 1806
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -1106,6 +1106,7 @@ HOST-SUFFIX,plusjp1.younoyes.com,Direct
 HOST-SUFFIX,plusus1.younoyes.com,Direct
 HOST-SUFFIX,plusus2.younoyes.com,Direct
 HOST-SUFFIX,plusus3.younoyes.com,Direct
+HOST-SUFFIX,polymas.com,Direct
 HOST-SUFFIX,ponyemu.com,Direct
 HOST-SUFFIX,pookcdn.net,Direct
 HOST-SUFFIX,pool.ntp.org,Direct
@@ -1175,6 +1176,7 @@ HOST-SUFFIX,rxcrs.com,Direct
 HOST-SUFFIX,saduck.top,Direct
 HOST-SUFFIX,safecaptcha.com,Direct
 HOST-SUFFIX,sanligu.top,Direct
+HOST-SUFFIX,santiyu.com,Direct
 HOST-SUFFIX,sapphiretech.com,Direct
 HOST-SUFFIX,sbtia.com,Direct
 HOST-SUFFIX,scbaijia.com,Direct

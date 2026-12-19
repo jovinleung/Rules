@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1804
+# 规则统计: 1806
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -1106,6 +1106,7 @@ DOMAIN-SUFFIX,plusjp1.younoyes.com
 DOMAIN-SUFFIX,plusus1.younoyes.com
 DOMAIN-SUFFIX,plusus2.younoyes.com
 DOMAIN-SUFFIX,plusus3.younoyes.com
+DOMAIN-SUFFIX,polymas.com
 DOMAIN-SUFFIX,ponyemu.com
 DOMAIN-SUFFIX,pookcdn.net
 DOMAIN-SUFFIX,pool.ntp.org
@@ -1175,6 +1176,7 @@ DOMAIN-SUFFIX,rxcrs.com
 DOMAIN-SUFFIX,saduck.top
 DOMAIN-SUFFIX,safecaptcha.com
 DOMAIN-SUFFIX,sanligu.top
+DOMAIN-SUFFIX,santiyu.com
 DOMAIN-SUFFIX,sapphiretech.com
 DOMAIN-SUFFIX,sbtia.com
 DOMAIN-SUFFIX,scbaijia.com

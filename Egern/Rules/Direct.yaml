@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1804
+# 规则统计: 1806
 
 no_resolve: true
 domain_set:
@@ -1109,6 +1109,7 @@ domain_suffix_set:
   - plusus1.younoyes.com
   - plusus2.younoyes.com
   - plusus3.younoyes.com
+  - polymas.com
   - ponyemu.com
   - pookcdn.net
   - pool.ntp.org
@@ -1178,6 +1179,7 @@ domain_suffix_set:
   - saduck.top
   - safecaptcha.com
   - sanligu.top
+  - santiyu.com
   - sapphiretech.com
   - sbtia.com
   - scbaijia.com

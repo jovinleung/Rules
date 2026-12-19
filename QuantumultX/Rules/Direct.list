@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1806
+# 规则统计: 1808
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -885,6 +885,7 @@ HOST-SUFFIX,kiwiot.com,Direct
 HOST-SUFFIX,kke.com.hk,Direct
 HOST-SUFFIX,kkmmy.com,Direct
 HOST-SUFFIX,kldai.vip,Direct
+HOST-SUFFIX,klw1.com,Direct
 HOST-SUFFIX,kmeila.com,Direct
 HOST-SUFFIX,knit.bid,Direct
 HOST-SUFFIX,koebpmhcce.com,Direct
@@ -1089,6 +1090,7 @@ HOST-SUFFIX,passnat.com,Direct
 HOST-SUFFIX,pcwatch.com,Direct
 HOST-SUFFIX,pdf001.com,Direct
 HOST-SUFFIX,pdhnx.com,Direct
+HOST-SUFFIX,phd3wfh.com,Direct
 HOST-SUFFIX,pheicloud.com,Direct
 HOST-SUFFIX,pianyuan.org,Direct
 HOST-SUFFIX,piedaochuan.top,Direct

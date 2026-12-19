@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1806
+# 规则统计: 1808
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -885,6 +885,7 @@ DOMAIN-SUFFIX,kiwiot.com
 DOMAIN-SUFFIX,kke.com.hk
 DOMAIN-SUFFIX,kkmmy.com
 DOMAIN-SUFFIX,kldai.vip
+DOMAIN-SUFFIX,klw1.com
 DOMAIN-SUFFIX,kmeila.com
 DOMAIN-SUFFIX,knit.bid
 DOMAIN-SUFFIX,koebpmhcce.com
@@ -1089,6 +1090,7 @@ DOMAIN-SUFFIX,passnat.com
 DOMAIN-SUFFIX,pcwatch.com
 DOMAIN-SUFFIX,pdf001.com
 DOMAIN-SUFFIX,pdhnx.com
+DOMAIN-SUFFIX,phd3wfh.com
 DOMAIN-SUFFIX,pheicloud.com
 DOMAIN-SUFFIX,pianyuan.org
 DOMAIN-SUFFIX,piedaochuan.top

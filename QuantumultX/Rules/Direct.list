@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1809
+# 规则统计: 1814
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -366,6 +366,7 @@ HOST-SUFFIX,bs-iot.com,Direct
 HOST-SUFFIX,bsbsb.top,Direct
 HOST-SUFFIX,btgpy.com,Direct
 HOST-SUFFIX,btsel5g.cc,Direct
+HOST-SUFFIX,bua.pp.ua,Direct
 HOST-SUFFIX,bunny.net,Direct
 HOST-SUFFIX,bvmlt.top,Direct
 HOST-SUFFIX,bxjddjt.com,Direct
@@ -775,6 +776,7 @@ HOST-SUFFIX,i955jr0pk.com,Direct
 HOST-SUFFIX,iadlioo.com,Direct
 HOST-SUFFIX,ibnjl.shop,Direct
 HOST-SUFFIX,ibwm5lynb6.com,Direct
+HOST-SUFFIX,iceawa.com,Direct
 HOST-SUFFIX,ichongjiayuan.com,Direct
 HOST-SUFFIX,icitycdn.com,Direct
 HOST-SUFFIX,icvcs.com,Direct
@@ -947,6 +949,7 @@ HOST-SUFFIX,lujiangct.top,Direct
 HOST-SUFFIX,luxiangwu.com,Direct
 HOST-SUFFIX,lw5.co,Direct
 HOST-SUFFIX,lx51ib3szv.cc,Direct
+HOST-SUFFIX,lybua.top,Direct
 HOST-SUFFIX,lyihub.com,Direct
 HOST-SUFFIX,lyilife.com,Direct
 HOST-SUFFIX,lzgame.top,Direct
@@ -1362,6 +1365,7 @@ HOST-SUFFIX,ugnas.cloud,Direct
 HOST-SUFFIX,ulife.group,Direct
 HOST-SUFFIX,uploadlog.com,Direct
 HOST-SUFFIX,upoem1.com,Direct
+HOST-SUFFIX,uqitong.top,Direct
 HOST-SUFFIX,us.ci,Direct
 HOST-SUFFIX,v-koolsh.com,Direct
 HOST-SUFFIX,vanjee.net,Direct
@@ -1548,6 +1552,7 @@ HOST-SUFFIX,yshoufa.com,Direct
 HOST-SUFFIX,yuanqidesk3.com,Direct
 HOST-SUFFIX,yueti.vip,Direct
 HOST-SUFFIX,yueyouqu.com,Direct
+HOST-SUFFIX,yukaidi.top,Direct
 HOST-SUFFIX,yunchen888.com,Direct
 HOST-SUFFIX,yunqin.online,Direct
 HOST-SUFFIX,yunzuoye.net,Direct

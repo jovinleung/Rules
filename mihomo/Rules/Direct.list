@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1809
+# 规则统计: 1814
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -366,6 +366,7 @@ DOMAIN-SUFFIX,bs-iot.com
 DOMAIN-SUFFIX,bsbsb.top
 DOMAIN-SUFFIX,btgpy.com
 DOMAIN-SUFFIX,btsel5g.cc
+DOMAIN-SUFFIX,bua.pp.ua
 DOMAIN-SUFFIX,bunny.net
 DOMAIN-SUFFIX,bvmlt.top
 DOMAIN-SUFFIX,bxjddjt.com
@@ -775,6 +776,7 @@ DOMAIN-SUFFIX,i955jr0pk.com
 DOMAIN-SUFFIX,iadlioo.com
 DOMAIN-SUFFIX,ibnjl.shop
 DOMAIN-SUFFIX,ibwm5lynb6.com
+DOMAIN-SUFFIX,iceawa.com
 DOMAIN-SUFFIX,ichongjiayuan.com
 DOMAIN-SUFFIX,icitycdn.com
 DOMAIN-SUFFIX,icvcs.com
@@ -947,6 +949,7 @@ DOMAIN-SUFFIX,lujiangct.top
 DOMAIN-SUFFIX,luxiangwu.com
 DOMAIN-SUFFIX,lw5.co
 DOMAIN-SUFFIX,lx51ib3szv.cc
+DOMAIN-SUFFIX,lybua.top
 DOMAIN-SUFFIX,lyihub.com
 DOMAIN-SUFFIX,lyilife.com
 DOMAIN-SUFFIX,lzgame.top
@@ -1362,6 +1365,7 @@ DOMAIN-SUFFIX,ugnas.cloud
 DOMAIN-SUFFIX,ulife.group
 DOMAIN-SUFFIX,uploadlog.com
 DOMAIN-SUFFIX,upoem1.com
+DOMAIN-SUFFIX,uqitong.top
 DOMAIN-SUFFIX,us.ci
 DOMAIN-SUFFIX,v-koolsh.com
 DOMAIN-SUFFIX,vanjee.net
@@ -1548,6 +1552,7 @@ DOMAIN-SUFFIX,yshoufa.com
 DOMAIN-SUFFIX,yuanqidesk3.com
 DOMAIN-SUFFIX,yueti.vip
 DOMAIN-SUFFIX,yueyouqu.com
+DOMAIN-SUFFIX,yukaidi.top
 DOMAIN-SUFFIX,yunchen888.com
 DOMAIN-SUFFIX,yunqin.online
 DOMAIN-SUFFIX,yunzuoye.net

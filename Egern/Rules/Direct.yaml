@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1809
+# 规则统计: 1814
 
 no_resolve: true
 domain_set:
@@ -369,6 +369,7 @@ domain_suffix_set:
   - bsbsb.top
   - btgpy.com
   - btsel5g.cc
+  - bua.pp.ua
   - bunny.net
   - bvmlt.top
   - bxjddjt.com
@@ -778,6 +779,7 @@ domain_suffix_set:
   - iadlioo.com
   - ibnjl.shop
   - ibwm5lynb6.com
+  - iceawa.com
   - ichongjiayuan.com
   - icitycdn.com
   - icvcs.com
@@ -950,6 +952,7 @@ domain_suffix_set:
   - luxiangwu.com
   - lw5.co
   - lx51ib3szv.cc
+  - lybua.top
   - lyihub.com
   - lyilife.com
   - lzgame.top
@@ -1365,6 +1368,7 @@ domain_suffix_set:
   - ulife.group
   - uploadlog.com
   - upoem1.com
+  - uqitong.top
   - us.ci
   - v-koolsh.com
   - vanjee.net
@@ -1551,6 +1555,7 @@ domain_suffix_set:
   - yuanqidesk3.com
   - yueti.vip
   - yueyouqu.com
+  - yukaidi.top
   - yunchen888.com
   - yunqin.online
   - yunzuoye.net

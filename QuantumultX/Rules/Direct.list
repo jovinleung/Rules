@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1808
+# 规则统计: 1809
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -897,6 +897,7 @@ HOST-SUFFIX,kuktxu.com,Direct
 HOST-SUFFIX,kuleu.com,Direct
 HOST-SUFFIX,kuntapp.com,Direct
 HOST-SUFFIX,kwai.net,Direct
+HOST-SUFFIX,lanjiemao.com,Direct
 HOST-SUFFIX,lanyun.net,Direct
 HOST-SUFFIX,laogongju.com,Direct
 HOST-SUFFIX,latexlive.com,Direct

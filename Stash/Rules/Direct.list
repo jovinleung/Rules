@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1808
+# 规则统计: 1809
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -897,6 +897,7 @@ DOMAIN-SUFFIX,kuktxu.com
 DOMAIN-SUFFIX,kuleu.com
 DOMAIN-SUFFIX,kuntapp.com
 DOMAIN-SUFFIX,kwai.net
+DOMAIN-SUFFIX,lanjiemao.com
 DOMAIN-SUFFIX,lanyun.net
 DOMAIN-SUFFIX,laogongju.com
 DOMAIN-SUFFIX,latexlive.com

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1814
+# 规则统计: 1815
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -329,6 +329,7 @@ HOST-SUFFIX,ba-hospital.com,Direct
 HOST-SUFFIX,babawar.com,Direct
 HOST-SUFFIX,baicaf.com,Direct
 HOST-SUFFIX,baidu94.com,Direct
+HOST-SUFFIX,baidux.shop,Direct
 HOST-SUFFIX,baiyishequ.com,Direct
 HOST-SUFFIX,bajie.la,Direct
 HOST-SUFFIX,bambulab.com,Direct

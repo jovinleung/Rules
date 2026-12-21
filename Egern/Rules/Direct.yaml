@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1814
+# 规则统计: 1815
 
 no_resolve: true
 domain_set:
@@ -332,6 +332,7 @@ domain_suffix_set:
   - babawar.com
   - baicaf.com
   - baidu94.com
+  - baidux.shop
   - baiyishequ.com
   - bajie.la
   - bambulab.com

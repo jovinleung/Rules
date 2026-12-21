@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1814
+# 规则统计: 1815
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -329,6 +329,7 @@ DOMAIN-SUFFIX,ba-hospital.com
 DOMAIN-SUFFIX,babawar.com
 DOMAIN-SUFFIX,baicaf.com
 DOMAIN-SUFFIX,baidu94.com
+DOMAIN-SUFFIX,baidux.shop
 DOMAIN-SUFFIX,baiyishequ.com
 DOMAIN-SUFFIX,bajie.la
 DOMAIN-SUFFIX,bambulab.com

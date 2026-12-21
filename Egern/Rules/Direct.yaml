@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1815
+# 规则统计: 1820
 
 no_resolve: true
 domain_set:
@@ -315,6 +315,7 @@ domain_suffix_set:
   - arena-cn.com
   - argotunnel.com
   - argslink.com
+  - arkdream.top
   - armvm.com
   - aroychmdcl.cc
   - asgardion.space
@@ -568,6 +569,7 @@ domain_suffix_set:
   - fjdejing.com
   - fjpit.com
   - flingtrainer.com
+  - flova.tv
   - fm-vip.com
   - fnspeed.net
   - fofuai.com
@@ -824,6 +826,7 @@ domain_suffix_set:
   - itptg.com
   - itui.cc
   - iya365.com
+  - izatcloud.net
   - jahwaec.com
   - jbsy20riz9.com
   - jduoduo.com
@@ -1138,6 +1141,7 @@ domain_suffix_set:
   - qdgsny.com
   - qianfan.app
   - qiankunshopping.com
+  - qianliu.com
   - qianuni.com
   - qianxuecloud.com
   - qianxueyunke.com
@@ -1276,6 +1280,7 @@ domain_suffix_set:
   - sxjd.ink
   - sxjiabeide.com
   - sxjkj22.top
+  - sxjx.fun
   - sxlljm.com
   - sxstczx.com
   - sy1.top

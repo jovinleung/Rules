@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1815
+# 规则统计: 1820
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -312,6 +312,7 @@ HOST-SUFFIX,arctime.pro,Direct
 HOST-SUFFIX,arena-cn.com,Direct
 HOST-SUFFIX,argotunnel.com,Direct
 HOST-SUFFIX,argslink.com,Direct
+HOST-SUFFIX,arkdream.top,Direct
 HOST-SUFFIX,armvm.com,Direct
 HOST-SUFFIX,aroychmdcl.cc,Direct
 HOST-SUFFIX,asgardion.space,Direct
@@ -565,6 +566,7 @@ HOST-SUFFIX,fitkingshop.com,Direct
 HOST-SUFFIX,fjdejing.com,Direct
 HOST-SUFFIX,fjpit.com,Direct
 HOST-SUFFIX,flingtrainer.com,Direct
+HOST-SUFFIX,flova.tv,Direct
 HOST-SUFFIX,fm-vip.com,Direct
 HOST-SUFFIX,fnspeed.net,Direct
 HOST-SUFFIX,fofuai.com,Direct
@@ -821,6 +823,7 @@ HOST-SUFFIX,istoreos.com,Direct
 HOST-SUFFIX,itptg.com,Direct
 HOST-SUFFIX,itui.cc,Direct
 HOST-SUFFIX,iya365.com,Direct
+HOST-SUFFIX,izatcloud.net,Direct
 HOST-SUFFIX,jahwaec.com,Direct
 HOST-SUFFIX,jbsy20riz9.com,Direct
 HOST-SUFFIX,jduoduo.com,Direct
@@ -1135,6 +1138,7 @@ HOST-SUFFIX,qbmfxs.com,Direct
 HOST-SUFFIX,qdgsny.com,Direct
 HOST-SUFFIX,qianfan.app,Direct
 HOST-SUFFIX,qiankunshopping.com,Direct
+HOST-SUFFIX,qianliu.com,Direct
 HOST-SUFFIX,qianuni.com,Direct
 HOST-SUFFIX,qianxuecloud.com,Direct
 HOST-SUFFIX,qianxueyunke.com,Direct
@@ -1273,6 +1277,7 @@ HOST-SUFFIX,sxdidc.com,Direct
 HOST-SUFFIX,sxjd.ink,Direct
 HOST-SUFFIX,sxjiabeide.com,Direct
 HOST-SUFFIX,sxjkj22.top,Direct
+HOST-SUFFIX,sxjx.fun,Direct
 HOST-SUFFIX,sxlljm.com,Direct
 HOST-SUFFIX,sxstczx.com,Direct
 HOST-SUFFIX,sy1.top,Direct

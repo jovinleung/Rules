@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1815
+# 规则统计: 1820
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -312,6 +312,7 @@ DOMAIN-SUFFIX,arctime.pro
 DOMAIN-SUFFIX,arena-cn.com
 DOMAIN-SUFFIX,argotunnel.com
 DOMAIN-SUFFIX,argslink.com
+DOMAIN-SUFFIX,arkdream.top
 DOMAIN-SUFFIX,armvm.com
 DOMAIN-SUFFIX,aroychmdcl.cc
 DOMAIN-SUFFIX,asgardion.space
@@ -565,6 +566,7 @@ DOMAIN-SUFFIX,fitkingshop.com
 DOMAIN-SUFFIX,fjdejing.com
 DOMAIN-SUFFIX,fjpit.com
 DOMAIN-SUFFIX,flingtrainer.com
+DOMAIN-SUFFIX,flova.tv
 DOMAIN-SUFFIX,fm-vip.com
 DOMAIN-SUFFIX,fnspeed.net
 DOMAIN-SUFFIX,fofuai.com
@@ -821,6 +823,7 @@ DOMAIN-SUFFIX,istoreos.com
 DOMAIN-SUFFIX,itptg.com
 DOMAIN-SUFFIX,itui.cc
 DOMAIN-SUFFIX,iya365.com
+DOMAIN-SUFFIX,izatcloud.net
 DOMAIN-SUFFIX,jahwaec.com
 DOMAIN-SUFFIX,jbsy20riz9.com
 DOMAIN-SUFFIX,jduoduo.com
@@ -1135,6 +1138,7 @@ DOMAIN-SUFFIX,qbmfxs.com
 DOMAIN-SUFFIX,qdgsny.com
 DOMAIN-SUFFIX,qianfan.app
 DOMAIN-SUFFIX,qiankunshopping.com
+DOMAIN-SUFFIX,qianliu.com
 DOMAIN-SUFFIX,qianuni.com
 DOMAIN-SUFFIX,qianxuecloud.com
 DOMAIN-SUFFIX,qianxueyunke.com
@@ -1273,6 +1277,7 @@ DOMAIN-SUFFIX,sxdidc.com
 DOMAIN-SUFFIX,sxjd.ink
 DOMAIN-SUFFIX,sxjiabeide.com
 DOMAIN-SUFFIX,sxjkj22.top
+DOMAIN-SUFFIX,sxjx.fun
 DOMAIN-SUFFIX,sxlljm.com
 DOMAIN-SUFFIX,sxstczx.com
 DOMAIN-SUFFIX,sy1.top

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1820
+# 规则统计: 1824
 
 no_resolve: true
 domain_set:
@@ -379,6 +379,7 @@ domain_suffix_set:
   - byyang.top
   - byyoung.top
   - ca-sinfusi.com
+  - caetar.com
   - calmate.cc
   - canghaiip.com
   - cangjie-lang.net
@@ -959,6 +960,7 @@ domain_suffix_set:
   - lybua.top
   - lyihub.com
   - lyilife.com
+  - lyxx.store
   - lzgame.top
   - m-team.cc
   - m-team.io
@@ -1468,6 +1470,7 @@ domain_suffix_set:
   - xiaochuanyun.com
   - xiaodingfang.com
   - xiaokuai.com
+  - xiaokuaicdn.com
   - xiaolikj.online
   - xiaomaicn.com
   - xiaoxia.vip
@@ -1491,6 +1494,7 @@ domain_suffix_set:
   - xixih.cc
   - xkdaili.com
   - xkkapk.com
+  - xmcys.top
   - xmearth.online
   - xmsnh.com
   - xn--4kq62z5rby2qupq9ub.top

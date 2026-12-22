@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1820
+# 规则统计: 1824
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -376,6 +376,7 @@ HOST-SUFFIX,bxlsj.com,Direct
 HOST-SUFFIX,byyang.top,Direct
 HOST-SUFFIX,byyoung.top,Direct
 HOST-SUFFIX,ca-sinfusi.com,Direct
+HOST-SUFFIX,caetar.com,Direct
 HOST-SUFFIX,calmate.cc,Direct
 HOST-SUFFIX,canghaiip.com,Direct
 HOST-SUFFIX,cangjie-lang.net,Direct
@@ -956,6 +957,7 @@ HOST-SUFFIX,lx51ib3szv.cc,Direct
 HOST-SUFFIX,lybua.top,Direct
 HOST-SUFFIX,lyihub.com,Direct
 HOST-SUFFIX,lyilife.com,Direct
+HOST-SUFFIX,lyxx.store,Direct
 HOST-SUFFIX,lzgame.top,Direct
 HOST-SUFFIX,m-team.cc,Direct
 HOST-SUFFIX,m-team.io,Direct
@@ -1465,6 +1467,7 @@ HOST-SUFFIX,xiaocaiyuan.com,Direct
 HOST-SUFFIX,xiaochuanyun.com,Direct
 HOST-SUFFIX,xiaodingfang.com,Direct
 HOST-SUFFIX,xiaokuai.com,Direct
+HOST-SUFFIX,xiaokuaicdn.com,Direct
 HOST-SUFFIX,xiaolikj.online,Direct
 HOST-SUFFIX,xiaomaicn.com,Direct
 HOST-SUFFIX,xiaoxia.vip,Direct
@@ -1488,6 +1491,7 @@ HOST-SUFFIX,xiwang.com,Direct
 HOST-SUFFIX,xixih.cc,Direct
 HOST-SUFFIX,xkdaili.com,Direct
 HOST-SUFFIX,xkkapk.com,Direct
+HOST-SUFFIX,xmcys.top,Direct
 HOST-SUFFIX,xmearth.online,Direct
 HOST-SUFFIX,xmsnh.com,Direct
 HOST-SUFFIX,xn--4kq62z5rby2qupq9ub.top,Direct

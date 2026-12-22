@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1820
+# 规则统计: 1824
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -376,6 +376,7 @@ DOMAIN-SUFFIX,bxlsj.com
 DOMAIN-SUFFIX,byyang.top
 DOMAIN-SUFFIX,byyoung.top
 DOMAIN-SUFFIX,ca-sinfusi.com
+DOMAIN-SUFFIX,caetar.com
 DOMAIN-SUFFIX,calmate.cc
 DOMAIN-SUFFIX,canghaiip.com
 DOMAIN-SUFFIX,cangjie-lang.net
@@ -956,6 +957,7 @@ DOMAIN-SUFFIX,lx51ib3szv.cc
 DOMAIN-SUFFIX,lybua.top
 DOMAIN-SUFFIX,lyihub.com
 DOMAIN-SUFFIX,lyilife.com
+DOMAIN-SUFFIX,lyxx.store
 DOMAIN-SUFFIX,lzgame.top
 DOMAIN-SUFFIX,m-team.cc
 DOMAIN-SUFFIX,m-team.io
@@ -1465,6 +1467,7 @@ DOMAIN-SUFFIX,xiaocaiyuan.com
 DOMAIN-SUFFIX,xiaochuanyun.com
 DOMAIN-SUFFIX,xiaodingfang.com
 DOMAIN-SUFFIX,xiaokuai.com
+DOMAIN-SUFFIX,xiaokuaicdn.com
 DOMAIN-SUFFIX,xiaolikj.online
 DOMAIN-SUFFIX,xiaomaicn.com
 DOMAIN-SUFFIX,xiaoxia.vip
@@ -1488,6 +1491,7 @@ DOMAIN-SUFFIX,xiwang.com
 DOMAIN-SUFFIX,xixih.cc
 DOMAIN-SUFFIX,xkdaili.com
 DOMAIN-SUFFIX,xkkapk.com
+DOMAIN-SUFFIX,xmcys.top
 DOMAIN-SUFFIX,xmearth.online
 DOMAIN-SUFFIX,xmsnh.com
 DOMAIN-SUFFIX,xn--4kq62z5rby2qupq9ub.top

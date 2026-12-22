@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1824
+# 规则统计: 1828
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -128,6 +128,7 @@ HOST,vi.l.qq.com,Direct
 HOST-SUFFIX,00333118.com,Direct
 HOST-SUFFIX,0044696.com,Direct
 HOST-SUFFIX,028zk01.net,Direct
+HOST-SUFFIX,029xxj.com,Direct
 HOST-SUFFIX,03241119.xyz,Direct
 HOST-SUFFIX,03917003.com,Direct
 HOST-SUFFIX,04805545.com,Direct
@@ -325,6 +326,7 @@ HOST-SUFFIX,axuex.top,Direct
 HOST-SUFFIX,azpromotion.com,Direct
 HOST-SUFFIX,azurpromilia.com,Direct
 HOST-SUFFIX,b675211.com,Direct
+HOST-SUFFIX,b7du3wmxlz.com,Direct
 HOST-SUFFIX,b7f3192.com,Direct
 HOST-SUFFIX,ba-hospital.com,Direct
 HOST-SUFFIX,babawar.com,Direct
@@ -504,6 +506,7 @@ HOST-SUFFIX,dockerpull.org,Direct
 HOST-SUFFIX,dockerpull.pw,Direct
 HOST-SUFFIX,dothantech.com,Direct
 HOST-SUFFIX,douqq.com,Direct
+HOST-SUFFIX,drefine.com,Direct
 HOST-SUFFIX,dropiy.com,Direct
 HOST-SUFFIX,drvceo.com,Direct
 HOST-SUFFIX,dskj-ops.com,Direct
@@ -547,6 +550,7 @@ HOST-SUFFIX,fastify.cc,Direct
 HOST-SUFFIX,fb71ef91e1014.beer,Direct
 HOST-SUFFIX,fdfinvoice.com,Direct
 HOST-SUFFIX,feihengip.com,Direct
+HOST-SUFFIX,feilingheit.com,Direct
 HOST-SUFFIX,feiniaobt.com,Direct
 HOST-SUFFIX,feiniugo.com,Direct
 HOST-SUFFIX,feiyujiaju.com,Direct

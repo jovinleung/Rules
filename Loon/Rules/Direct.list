@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1824
+# 规则统计: 1828
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -128,6 +128,7 @@ DOMAIN,vi.l.qq.com
 DOMAIN-SUFFIX,00333118.com
 DOMAIN-SUFFIX,0044696.com
 DOMAIN-SUFFIX,028zk01.net
+DOMAIN-SUFFIX,029xxj.com
 DOMAIN-SUFFIX,03241119.xyz
 DOMAIN-SUFFIX,03917003.com
 DOMAIN-SUFFIX,04805545.com
@@ -325,6 +326,7 @@ DOMAIN-SUFFIX,axuex.top
 DOMAIN-SUFFIX,azpromotion.com
 DOMAIN-SUFFIX,azurpromilia.com
 DOMAIN-SUFFIX,b675211.com
+DOMAIN-SUFFIX,b7du3wmxlz.com
 DOMAIN-SUFFIX,b7f3192.com
 DOMAIN-SUFFIX,ba-hospital.com
 DOMAIN-SUFFIX,babawar.com
@@ -504,6 +506,7 @@ DOMAIN-SUFFIX,dockerpull.org
 DOMAIN-SUFFIX,dockerpull.pw
 DOMAIN-SUFFIX,dothantech.com
 DOMAIN-SUFFIX,douqq.com
+DOMAIN-SUFFIX,drefine.com
 DOMAIN-SUFFIX,dropiy.com
 DOMAIN-SUFFIX,drvceo.com
 DOMAIN-SUFFIX,dskj-ops.com
@@ -547,6 +550,7 @@ DOMAIN-SUFFIX,fastify.cc
 DOMAIN-SUFFIX,fb71ef91e1014.beer
 DOMAIN-SUFFIX,fdfinvoice.com
 DOMAIN-SUFFIX,feihengip.com
+DOMAIN-SUFFIX,feilingheit.com
 DOMAIN-SUFFIX,feiniaobt.com
 DOMAIN-SUFFIX,feiniugo.com
 DOMAIN-SUFFIX,feiyujiaju.com

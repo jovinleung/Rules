@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1828
+# 规则统计: 1832
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -455,6 +455,7 @@ HOST-SUFFIX,coros.com,Direct
 HOST-SUFFIX,cqhy.fun,Direct
 HOST-SUFFIX,cqjypg.com,Direct
 HOST-SUFFIX,cqnbmarathon.com,Direct
+HOST-SUFFIX,cqshean.com,Direct
 HOST-SUFFIX,crrcgo.cc,Direct
 HOST-SUFFIX,crtyhr.com,Direct
 HOST-SUFFIX,csasnet.net,Direct
@@ -556,6 +557,7 @@ HOST-SUFFIX,feiniugo.com,Direct
 HOST-SUFFIX,feiyujiaju.com,Direct
 HOST-SUFFIX,feizhiyi.com,Direct
 HOST-SUFFIX,fengda.me,Direct
+HOST-SUFFIX,fengmian001.com,Direct
 HOST-SUFFIX,fengsutb.com,Direct
 HOST-SUFFIX,fenno.ai,Direct
 HOST-SUFFIX,fexsqz.com,Direct
@@ -684,6 +686,7 @@ HOST-SUFFIX,gxnnjidingkeji.top,Direct
 HOST-SUFFIX,gxnnxsqy.top,Direct
 HOST-SUFFIX,gxqmeiwujun.com,Direct
 HOST-SUFFIX,gxrke1715.com,Direct
+HOST-SUFFIX,gyycgkb.com,Direct
 HOST-SUFFIX,gzjkoa.com,Direct
 HOST-SUFFIX,gzybao.com,Direct
 HOST-SUFFIX,h5bqb.top,Direct
@@ -1164,6 +1167,7 @@ HOST-SUFFIX,qqzeng.com,Direct
 HOST-SUFFIX,qswpt.com,Direct
 HOST-SUFFIX,quanxinfu.com,Direct
 HOST-SUFFIX,quanzhua.com,Direct
+HOST-SUFFIX,qushuiyin.ink,Direct
 HOST-SUFFIX,quwan.co,Direct
 HOST-SUFFIX,quxuanshu.com,Direct
 HOST-SUFFIX,qweapi.com,Direct

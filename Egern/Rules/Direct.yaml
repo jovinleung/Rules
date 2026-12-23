@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1835
+# 规则统计: 1836
 
 no_resolve: true
 domain_set:
@@ -410,6 +410,7 @@ domain_suffix_set:
   - chatlabs.net
   - chaxunjiao.com
   - chaz.fun
+  - chem-99.com
   - chengguo4.com
   - chengguodj.com
   - chenyuxia.com

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1835
+# 规则统计: 1836
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -407,6 +407,7 @@ DOMAIN-SUFFIX,chaoway.net
 DOMAIN-SUFFIX,chatlabs.net
 DOMAIN-SUFFIX,chaxunjiao.com
 DOMAIN-SUFFIX,chaz.fun
+DOMAIN-SUFFIX,chem-99.com
 DOMAIN-SUFFIX,chengguo4.com
 DOMAIN-SUFFIX,chengguodj.com
 DOMAIN-SUFFIX,chenyuxia.com

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1835
+# 规则统计: 1836
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -407,6 +407,7 @@ HOST-SUFFIX,chaoway.net,Direct
 HOST-SUFFIX,chatlabs.net,Direct
 HOST-SUFFIX,chaxunjiao.com,Direct
 HOST-SUFFIX,chaz.fun,Direct
+HOST-SUFFIX,chem-99.com,Direct
 HOST-SUFFIX,chengguo4.com,Direct
 HOST-SUFFIX,chengguodj.com,Direct
 HOST-SUFFIX,chenyuxia.com,Direct

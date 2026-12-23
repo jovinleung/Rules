@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1832
+# 规则统计: 1835
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -984,6 +984,7 @@ DOMAIN-SUFFIX,mcrmb.com
 DOMAIN-SUFFIX,mcxyzt.cc
 DOMAIN-SUFFIX,medtechshare.com
 DOMAIN-SUFFIX,meetkb.com
+DOMAIN-SUFFIX,meiawards.com
 DOMAIN-SUFFIX,meijian.com
 DOMAIN-SUFFIX,meimuyingxiao.com
 DOMAIN-SUFFIX,meishiffx.online
@@ -1017,6 +1018,7 @@ DOMAIN-SUFFIX,mobbananagame.com
 DOMAIN-SUFFIX,mochadj.com
 DOMAIN-SUFFIX,moctory.com
 DOMAIN-SUFFIX,modaiyun.com
+DOMAIN-SUFFIX,modaobj.com
 DOMAIN-SUFFIX,modelscope.net
 DOMAIN-SUFFIX,mojuedu.com
 DOMAIN-SUFFIX,monkeyray.net
@@ -1198,6 +1200,7 @@ DOMAIN-SUFFIX,saduck.top
 DOMAIN-SUFFIX,safecaptcha.com
 DOMAIN-SUFFIX,sanligu.top
 DOMAIN-SUFFIX,santiyu.com
+DOMAIN-SUFFIX,sanyjp.com
 DOMAIN-SUFFIX,sapphiretech.com
 DOMAIN-SUFFIX,sbtia.com
 DOMAIN-SUFFIX,scbaijia.com

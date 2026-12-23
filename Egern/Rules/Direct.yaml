@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1832
+# 规则统计: 1835
 
 no_resolve: true
 domain_set:
@@ -987,6 +987,7 @@ domain_suffix_set:
   - mcxyzt.cc
   - medtechshare.com
   - meetkb.com
+  - meiawards.com
   - meijian.com
   - meimuyingxiao.com
   - meishiffx.online
@@ -1020,6 +1021,7 @@ domain_suffix_set:
   - mochadj.com
   - moctory.com
   - modaiyun.com
+  - modaobj.com
   - modelscope.net
   - mojuedu.com
   - monkeyray.net
@@ -1201,6 +1203,7 @@ domain_suffix_set:
   - safecaptcha.com
   - sanligu.top
   - santiyu.com
+  - sanyjp.com
   - sapphiretech.com
   - sbtia.com
   - scbaijia.com

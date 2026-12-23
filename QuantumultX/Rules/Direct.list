@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1832
+# 规则统计: 1835
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -984,6 +984,7 @@ HOST-SUFFIX,mcrmb.com,Direct
 HOST-SUFFIX,mcxyzt.cc,Direct
 HOST-SUFFIX,medtechshare.com,Direct
 HOST-SUFFIX,meetkb.com,Direct
+HOST-SUFFIX,meiawards.com,Direct
 HOST-SUFFIX,meijian.com,Direct
 HOST-SUFFIX,meimuyingxiao.com,Direct
 HOST-SUFFIX,meishiffx.online,Direct
@@ -1017,6 +1018,7 @@ HOST-SUFFIX,mobbananagame.com,Direct
 HOST-SUFFIX,mochadj.com,Direct
 HOST-SUFFIX,moctory.com,Direct
 HOST-SUFFIX,modaiyun.com,Direct
+HOST-SUFFIX,modaobj.com,Direct
 HOST-SUFFIX,modelscope.net,Direct
 HOST-SUFFIX,mojuedu.com,Direct
 HOST-SUFFIX,monkeyray.net,Direct
@@ -1198,6 +1200,7 @@ HOST-SUFFIX,saduck.top,Direct
 HOST-SUFFIX,safecaptcha.com,Direct
 HOST-SUFFIX,sanligu.top,Direct
 HOST-SUFFIX,santiyu.com,Direct
+HOST-SUFFIX,sanyjp.com,Direct
 HOST-SUFFIX,sapphiretech.com,Direct
 HOST-SUFFIX,sbtia.com,Direct
 HOST-SUFFIX,scbaijia.com,Direct

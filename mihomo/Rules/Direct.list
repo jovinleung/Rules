@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1836
+# 规则统计: 1840
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -277,6 +277,7 @@ DOMAIN-SUFFIX,aidien.fun
 DOMAIN-SUFFIX,aidream.website
 DOMAIN-SUFFIX,aigodlike.com
 DOMAIN-SUFFIX,aihubmix.com
+DOMAIN-SUFFIX,aimes-soft.com
 DOMAIN-SUFFIX,ainfinit.com
 DOMAIN-SUFFIX,aisnogames.com
 DOMAIN-SUFFIX,aistudio-app.com
@@ -713,6 +714,7 @@ DOMAIN-SUFFIX,hbymfswz.com
 DOMAIN-SUFFIX,hclassplatform.com
 DOMAIN-SUFFIX,hdbz.net
 DOMAIN-SUFFIX,hdcm00.com
+DOMAIN-SUFFIX,hddtool.com
 DOMAIN-SUFFIX,heifeichixu.com
 DOMAIN-SUFFIX,heiliao.com
 DOMAIN-SUFFIX,hellotalk.com
@@ -972,6 +974,7 @@ DOMAIN-SUFFIX,m-team.io
 DOMAIN-SUFFIX,machtalk.net
 DOMAIN-SUFFIX,manbangcredit.com
 DOMAIN-SUFFIX,manfuz.co
+DOMAIN-SUFFIX,maoyumeng.club
 DOMAIN-SUFFIX,maticooads.com
 DOMAIN-SUFFIX,maxdo.tech
 DOMAIN-SUFFIX,mayihttp.com
@@ -1014,6 +1017,7 @@ DOMAIN-SUFFIX,minor-api-os.hoyoverse.com
 DOMAIN-SUFFIX,miraiemby.com
 DOMAIN-SUFFIX,misoso.cc
 DOMAIN-SUFFIX,mixly.org
+DOMAIN-SUFFIX,mmlinux.com
 DOMAIN-SUFFIX,mobai.sbs
 DOMAIN-SUFFIX,mobbananagame.com
 DOMAIN-SUFFIX,mochadj.com

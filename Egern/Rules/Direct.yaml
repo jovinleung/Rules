@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1842
+# 规则统计: 1845
 
 no_resolve: true
 domain_set:
@@ -820,6 +820,7 @@ domain_suffix_set:
   - infistar.cc
   - initaq.com
   - inmobicdn.net
+  - inout.top
   - inte.net
   - ioapk.com
   - iosgujian.com
@@ -1557,6 +1558,7 @@ domain_suffix_set:
   - yifanera.com
   - yikeapi.com
   - yilihui.com
+  - yingmuwl.com
   - yingshi.dog
   - yinuofuli.com
   - yishares.com
@@ -1618,6 +1620,7 @@ domain_suffix_set:
   - zjjslawyer.com
   - zjshulong.com
   - zjxhedu.com
+  - zjxingyun.xin
   - zllinks.com
   - zmaticoo.com
   - zmis.me

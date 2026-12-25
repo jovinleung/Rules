@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1842
+# 规则统计: 1845
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -817,6 +817,7 @@ HOST-SUFFIX,infini-fantasy.com,Direct
 HOST-SUFFIX,infistar.cc,Direct
 HOST-SUFFIX,initaq.com,Direct
 HOST-SUFFIX,inmobicdn.net,Direct
+HOST-SUFFIX,inout.top,Direct
 HOST-SUFFIX,inte.net,Direct
 HOST-SUFFIX,ioapk.com,Direct
 HOST-SUFFIX,iosgujian.com,Direct
@@ -1554,6 +1555,7 @@ HOST-SUFFIX,yicaiykt.com,Direct
 HOST-SUFFIX,yifanera.com,Direct
 HOST-SUFFIX,yikeapi.com,Direct
 HOST-SUFFIX,yilihui.com,Direct
+HOST-SUFFIX,yingmuwl.com,Direct
 HOST-SUFFIX,yingshi.dog,Direct
 HOST-SUFFIX,yinuofuli.com,Direct
 HOST-SUFFIX,yishares.com,Direct
@@ -1615,6 +1617,7 @@ HOST-SUFFIX,zi1029panda.top,Direct
 HOST-SUFFIX,zjjslawyer.com,Direct
 HOST-SUFFIX,zjshulong.com,Direct
 HOST-SUFFIX,zjxhedu.com,Direct
+HOST-SUFFIX,zjxingyun.xin,Direct
 HOST-SUFFIX,zllinks.com,Direct
 HOST-SUFFIX,zmaticoo.com,Direct
 HOST-SUFFIX,zmis.me,Direct

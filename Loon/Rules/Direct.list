@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1842
+# 规则统计: 1845
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -817,6 +817,7 @@ DOMAIN-SUFFIX,infini-fantasy.com
 DOMAIN-SUFFIX,infistar.cc
 DOMAIN-SUFFIX,initaq.com
 DOMAIN-SUFFIX,inmobicdn.net
+DOMAIN-SUFFIX,inout.top
 DOMAIN-SUFFIX,inte.net
 DOMAIN-SUFFIX,ioapk.com
 DOMAIN-SUFFIX,iosgujian.com
@@ -1554,6 +1555,7 @@ DOMAIN-SUFFIX,yicaiykt.com
 DOMAIN-SUFFIX,yifanera.com
 DOMAIN-SUFFIX,yikeapi.com
 DOMAIN-SUFFIX,yilihui.com
+DOMAIN-SUFFIX,yingmuwl.com
 DOMAIN-SUFFIX,yingshi.dog
 DOMAIN-SUFFIX,yinuofuli.com
 DOMAIN-SUFFIX,yishares.com
@@ -1615,6 +1617,7 @@ DOMAIN-SUFFIX,zi1029panda.top
 DOMAIN-SUFFIX,zjjslawyer.com
 DOMAIN-SUFFIX,zjshulong.com
 DOMAIN-SUFFIX,zjxhedu.com
+DOMAIN-SUFFIX,zjxingyun.xin
 DOMAIN-SUFFIX,zllinks.com
 DOMAIN-SUFFIX,zmaticoo.com
 DOMAIN-SUFFIX,zmis.me

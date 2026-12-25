@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1840
+# 规则统计: 1842
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -515,6 +515,7 @@ DOMAIN-SUFFIX,drvceo.com
 DOMAIN-SUFFIX,dskj-ops.com
 DOMAIN-SUFFIX,dtinsure.com
 DOMAIN-SUFFIX,dtproj.top
+DOMAIN-SUFFIX,duoduoke.net
 DOMAIN-SUFFIX,dushe1.app
 DOMAIN-SUFFIX,duswx.com
 DOMAIN-SUFFIX,dw2.co
@@ -962,6 +963,7 @@ DOMAIN-SUFFIX,lty02.com
 DOMAIN-SUFFIX,lucky.gd
 DOMAIN-SUFFIX,lujiangct.top
 DOMAIN-SUFFIX,luxiangwu.com
+DOMAIN-SUFFIX,lvbhu.top
 DOMAIN-SUFFIX,lw5.co
 DOMAIN-SUFFIX,lx51ib3szv.cc
 DOMAIN-SUFFIX,lybua.top

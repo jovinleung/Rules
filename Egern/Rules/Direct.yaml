@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1840
+# 规则统计: 1842
 
 no_resolve: true
 domain_set:
@@ -518,6 +518,7 @@ domain_suffix_set:
   - dskj-ops.com
   - dtinsure.com
   - dtproj.top
+  - duoduoke.net
   - dushe1.app
   - duswx.com
   - dw2.co
@@ -965,6 +966,7 @@ domain_suffix_set:
   - lucky.gd
   - lujiangct.top
   - luxiangwu.com
+  - lvbhu.top
   - lw5.co
   - lx51ib3szv.cc
   - lybua.top

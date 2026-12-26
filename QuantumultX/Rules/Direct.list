@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1845
+# 规则统计: 1860
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -184,6 +184,7 @@ HOST-SUFFIX,4399zmxy.com,Direct
 HOST-SUFFIX,44nc.com,Direct
 HOST-SUFFIX,477zw3.com,Direct
 HOST-SUFFIX,4942.cc,Direct
+HOST-SUFFIX,4ae8xsq18s.com,Direct
 HOST-SUFFIX,4kgj.com,Direct
 HOST-SUFFIX,4kzn.cc,Direct
 HOST-SUFFIX,4xiaoshuo.org,Direct
@@ -230,6 +231,7 @@ HOST-SUFFIX,888lm02.com,Direct
 HOST-SUFFIX,88923531.com,Direct
 HOST-SUFFIX,88996api.cloud,Direct
 HOST-SUFFIX,8dks.com,Direct
+HOST-SUFFIX,8gynq2b.cc,Direct
 HOST-SUFFIX,8kc.top,Direct
 HOST-SUFFIX,8quan.com,Direct
 HOST-SUFFIX,8x14khzwmi.com,Direct
@@ -378,6 +380,7 @@ HOST-SUFFIX,bxjddjt.com,Direct
 HOST-SUFFIX,bxlsj.com,Direct
 HOST-SUFFIX,byyang.top,Direct
 HOST-SUFFIX,byyoung.top,Direct
+HOST-SUFFIX,c31lyi3.cc,Direct
 HOST-SUFFIX,ca-sinfusi.com,Direct
 HOST-SUFFIX,caetar.com,Direct
 HOST-SUFFIX,calmate.cc,Direct
@@ -430,6 +433,7 @@ HOST-SUFFIX,ciallo.party,Direct
 HOST-SUFFIX,cilikongjian.com,Direct
 HOST-SUFFIX,cilizhai.net,Direct
 HOST-SUFFIX,cindy.app,Direct
+HOST-SUFFIX,ciweiyunyin.com,Direct
 HOST-SUFFIX,ciyuancenter.cc,Direct
 HOST-SUFFIX,ckbf88.com,Direct
 HOST-SUFFIX,claisly.com,Direct
@@ -540,6 +544,7 @@ HOST-SUFFIX,enyugame.net,Direct
 HOST-SUFFIX,epark.cc,Direct
 HOST-SUFFIX,epg.aptv.app,Direct
 HOST-SUFFIX,epg.v1.mk,Direct
+HOST-SUFFIX,eprintsw.com,Direct
 HOST-SUFFIX,erocraft.com,Direct
 HOST-SUFFIX,et0731.com,Direct
 HOST-SUFFIX,everdrawing.com,Direct
@@ -605,6 +610,7 @@ HOST-SUFFIX,fzvcolco.com,Direct
 HOST-SUFFIX,fzwqq.com,Direct
 HOST-SUFFIX,g74.com,Direct
 HOST-SUFFIX,g7c3wqc.cc,Direct
+HOST-SUFFIX,g7w02h305n.com,Direct
 HOST-SUFFIX,gacicv.com,Direct
 HOST-SUFFIX,gaishitongshu.com,Direct
 HOST-SUFFIX,game.maj-soul.com,Direct
@@ -939,6 +945,7 @@ HOST-SUFFIX,lianguo-tech.com,Direct
 HOST-SUFFIX,liangyuji.com,Direct
 HOST-SUFFIX,libtv.com,Direct
 HOST-SUFFIX,lightmake.site,Direct
+HOST-SUFFIX,likun.im,Direct
 HOST-SUFFIX,limaogushi.com,Direct
 HOST-SUFFIX,linka2a.net,Direct
 HOST-SUFFIX,linkcircle.net,Direct
@@ -954,6 +961,7 @@ HOST-SUFFIX,ljj233.top,Direct
 HOST-SUFFIX,lmm85.com,Direct
 HOST-SUFFIX,localhost.ptlogin2.qq.com,Direct
 HOST-SUFFIX,localhost.sec.qq.com,Direct
+HOST-SUFFIX,lodey15i1c6ia4k145h7.com,Direct
 HOST-SUFFIX,lodop.net,Direct
 HOST-SUFFIX,longmenshuju.com,Direct
 HOST-SUFFIX,loveutips.com,Direct
@@ -1000,6 +1008,7 @@ HOST-SUFFIX,melecode.com,Direct
 HOST-SUFFIX,meloong.com,Direct
 HOST-SUFFIX,members.3322.org,Direct
 HOST-SUFFIX,meoof-pet.com,Direct
+HOST-SUFFIX,meta-huanxuan.com,Direct
 HOST-SUFFIX,metrix.bar,Direct
 HOST-SUFFIX,mfdqsc.com,Direct
 HOST-SUFFIX,mfosunhani.com,Direct
@@ -1084,6 +1093,7 @@ HOST-SUFFIX,oceando.cloud,Direct
 HOST-SUFFIX,oemdss.com,Direct
 HOST-SUFFIX,ohdnhxj.com,Direct
 HOST-SUFFIX,oiapi.net,Direct
+HOST-SUFFIX,oibpawormg.com,Direct
 HOST-SUFFIX,ok321.top,Direct
 HOST-SUFFIX,omq.cc,Direct
 HOST-SUFFIX,onebuygz.com,Direct
@@ -1104,6 +1114,7 @@ HOST-SUFFIX,ottai.com,Direct
 HOST-SUFFIX,ottiptv.cc,Direct
 HOST-SUFFIX,ourom.top,Direct
 HOST-SUFFIX,ourschool.cc,Direct
+HOST-SUFFIX,owpey1jjvm.com,Direct
 HOST-SUFFIX,p01.epsonconnect.com,Direct
 HOST-SUFFIX,packertec.com,Direct
 HOST-SUFFIX,paijitang.com,Direct
@@ -1270,6 +1281,7 @@ HOST-SUFFIX,snltty.com,Direct
 HOST-SUFFIX,socbro.com,Direct
 HOST-SUFFIX,sofan.in,Direct
 HOST-SUFFIX,sollin.top,Direct
+HOST-SUFFIX,songxichen.com,Direct
 HOST-SUFFIX,soofun.online,Direct
 HOST-SUFFIX,sososhu.com,Direct
 HOST-SUFFIX,soulteary.com,Direct
@@ -1356,6 +1368,7 @@ HOST-SUFFIX,tmwanba.com,Direct
 HOST-SUFFIX,tnas.link,Direct
 HOST-SUFFIX,tnas.online,Direct
 HOST-SUFFIX,tongkask.com,Direct
+HOST-SUFFIX,tongpubg.cloud,Direct
 HOST-SUFFIX,tongxids.com,Direct
 HOST-SUFFIX,tool56.com,Direct
 HOST-SUFFIX,topkee.com,Direct
@@ -1547,12 +1560,14 @@ HOST-SUFFIX,yeguo-duanju.online,Direct
 HOST-SUFFIX,yeguo.app,Direct
 HOST-SUFFIX,yeguodj.com,Direct
 HOST-SUFFIX,ygdj17.com,Direct
+HOST-SUFFIX,yh29228.com,Direct
 HOST-SUFFIX,yh29798.com,Direct
 HOST-SUFFIX,yhxjkj.top,Direct
 HOST-SUFFIX,yi-ll.com,Direct
 HOST-SUFFIX,yibanbianji.com,Direct
 HOST-SUFFIX,yicaiykt.com,Direct
 HOST-SUFFIX,yifanera.com,Direct
+HOST-SUFFIX,yihetang.com,Direct
 HOST-SUFFIX,yikeapi.com,Direct
 HOST-SUFFIX,yilihui.com,Direct
 HOST-SUFFIX,yingmuwl.com,Direct

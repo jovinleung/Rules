@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1860
+# 规则统计: 1862
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -189,6 +189,7 @@ DOMAIN-SUFFIX,4kgj.com
 DOMAIN-SUFFIX,4kzn.cc
 DOMAIN-SUFFIX,4xiaoshuo.org
 DOMAIN-SUFFIX,4xvr.net
+DOMAIN-SUFFIX,51151.casacam.net
 DOMAIN-SUFFIX,51kandianshi.com
 DOMAIN-SUFFIX,51mowan.com
 DOMAIN-SUFFIX,51tbox.com
@@ -286,6 +287,7 @@ DOMAIN-SUFFIX,aistudio-app.com
 DOMAIN-SUFFIX,aitongqian.com
 DOMAIN-SUFFIX,aixiashu.la
 DOMAIN-SUFFIX,aiyohoo.com
+DOMAIN-SUFFIX,aizuoye100.com
 DOMAIN-SUFFIX,akamaihd.net
 DOMAIN-SUFFIX,akamaized.net
 DOMAIN-SUFFIX,aliziku.com

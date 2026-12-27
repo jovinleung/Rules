@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1860
+# 规则统计: 1862
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -189,6 +189,7 @@ HOST-SUFFIX,4kgj.com,Direct
 HOST-SUFFIX,4kzn.cc,Direct
 HOST-SUFFIX,4xiaoshuo.org,Direct
 HOST-SUFFIX,4xvr.net,Direct
+HOST-SUFFIX,51151.casacam.net,Direct
 HOST-SUFFIX,51kandianshi.com,Direct
 HOST-SUFFIX,51mowan.com,Direct
 HOST-SUFFIX,51tbox.com,Direct
@@ -286,6 +287,7 @@ HOST-SUFFIX,aistudio-app.com,Direct
 HOST-SUFFIX,aitongqian.com,Direct
 HOST-SUFFIX,aixiashu.la,Direct
 HOST-SUFFIX,aiyohoo.com,Direct
+HOST-SUFFIX,aizuoye100.com,Direct
 HOST-SUFFIX,akamaihd.net,Direct
 HOST-SUFFIX,akamaized.net,Direct
 HOST-SUFFIX,aliziku.com,Direct

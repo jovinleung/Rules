@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1860
+# 规则统计: 1862
 
 no_resolve: true
 domain_set:
@@ -192,6 +192,7 @@ domain_suffix_set:
   - 4kzn.cc
   - 4xiaoshuo.org
   - 4xvr.net
+  - 51151.casacam.net
   - 51kandianshi.com
   - 51mowan.com
   - 51tbox.com
@@ -289,6 +290,7 @@ domain_suffix_set:
   - aitongqian.com
   - aixiashu.la
   - aiyohoo.com
+  - aizuoye100.com
   - akamaihd.net
   - akamaized.net
   - aliziku.com

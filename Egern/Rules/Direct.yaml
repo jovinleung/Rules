@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1862
+# 规则统计: 1864
 
 no_resolve: true
 domain_set:
@@ -934,6 +934,7 @@ domain_suffix_set:
   - laupqc.com
   - lcdn-locator.apple.com
   - lcdn-registration.apple.com
+  - lckmzx.com
   - ldboost.com
   - ldd678.com
   - leadweigh.com
@@ -1363,6 +1364,7 @@ domain_suffix_set:
   - tianlala.com
   - tianruo.xyz
   - timbrd.com
+  - timebook.cc
   - tixue.net
   - tjfuxinjia.com
   - tjnhscgs.com

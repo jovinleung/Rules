@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1862
+# 规则统计: 1864
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -931,6 +931,7 @@ HOST-SUFFIX,latexlive.com,Direct
 HOST-SUFFIX,laupqc.com,Direct
 HOST-SUFFIX,lcdn-locator.apple.com,Direct
 HOST-SUFFIX,lcdn-registration.apple.com,Direct
+HOST-SUFFIX,lckmzx.com,Direct
 HOST-SUFFIX,ldboost.com,Direct
 HOST-SUFFIX,ldd678.com,Direct
 HOST-SUFFIX,leadweigh.com,Direct
@@ -1360,6 +1361,7 @@ HOST-SUFFIX,thw8p8.com,Direct
 HOST-SUFFIX,tianlala.com,Direct
 HOST-SUFFIX,tianruo.xyz,Direct
 HOST-SUFFIX,timbrd.com,Direct
+HOST-SUFFIX,timebook.cc,Direct
 HOST-SUFFIX,tixue.net,Direct
 HOST-SUFFIX,tjfuxinjia.com,Direct
 HOST-SUFFIX,tjnhscgs.com,Direct

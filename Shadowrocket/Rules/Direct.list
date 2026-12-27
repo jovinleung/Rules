@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1864
+# 规则统计: 1865
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -1291,6 +1291,7 @@ DOMAIN-SUFFIX,soulteary.com
 DOMAIN-SUFFIX,spisec.com
 DOMAIN-SUFFIX,spst1.com
 DOMAIN-SUFFIX,sptv.ii00.cc
+DOMAIN-SUFFIX,sqwannet.com
 DOMAIN-SUFFIX,ssjj2.com
 DOMAIN-SUFFIX,stargame.group
 DOMAIN-SUFFIX,starlink.uno

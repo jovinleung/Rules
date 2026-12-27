@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1864
+# 规则统计: 1865
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -1291,6 +1291,7 @@ HOST-SUFFIX,soulteary.com,Direct
 HOST-SUFFIX,spisec.com,Direct
 HOST-SUFFIX,spst1.com,Direct
 HOST-SUFFIX,sptv.ii00.cc,Direct
+HOST-SUFFIX,sqwannet.com,Direct
 HOST-SUFFIX,ssjj2.com,Direct
 HOST-SUFFIX,stargame.group,Direct
 HOST-SUFFIX,starlink.uno,Direct

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1865
+# 规则统计: 1871
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -143,6 +143,7 @@ HOST-SUFFIX,112114.xyz,Direct
 HOST-SUFFIX,115cdn.de,Direct
 HOST-SUFFIX,123795.com,Direct
 HOST-SUFFIX,123clouddisk.com,Direct
+HOST-SUFFIX,123jx.vip,Direct
 HOST-SUFFIX,1254225.com,Direct
 HOST-SUFFIX,12zayb.com,Direct
 HOST-SUFFIX,1335273.com,Direct
@@ -744,6 +745,7 @@ HOST-SUFFIX,hjgdrop.cc,Direct
 HOST-SUFFIX,hkchat.app,Direct
 HOST-SUFFIX,hnchasing.com,Direct
 HOST-SUFFIX,hndk1.com,Direct
+HOST-SUFFIX,hnxsl.top,Direct
 HOST-SUFFIX,hnxzctec.com,Direct
 HOST-SUFFIX,hnzjyw.com,Direct
 HOST-SUFFIX,ho9.cc,Direct
@@ -1178,6 +1180,7 @@ HOST-SUFFIX,qianxueyunke.com,Direct
 HOST-SUFFIX,qianyuanshutou.com,Direct
 HOST-SUFFIX,qiaoqiaoyun.com,Direct
 HOST-SUFFIX,qiaoxuesi.com,Direct
+HOST-SUFFIX,qibook.com,Direct
 HOST-SUFFIX,qingjiansoft.com,Direct
 HOST-SUFFIX,qinglue.com,Direct
 HOST-SUFFIX,qiongshu.net,Direct
@@ -1189,6 +1192,7 @@ HOST-SUFFIX,qmpx.net,Direct
 HOST-SUFFIX,qpe27.top,Direct
 HOST-SUFFIX,qqzeng.com,Direct
 HOST-SUFFIX,qswpt.com,Direct
+HOST-SUFFIX,quanpt.com,Direct
 HOST-SUFFIX,quanxinfu.com,Direct
 HOST-SUFFIX,quanzhua.com,Direct
 HOST-SUFFIX,qushuiyin.ink,Direct
@@ -1266,6 +1270,7 @@ HOST-SUFFIX,shunjing.xin,Direct
 HOST-SUFFIX,shuqiandiqiu.com,Direct
 HOST-SUFFIX,shytkjgs.com,Direct
 HOST-SUFFIX,shyxhy.com,Direct
+HOST-SUFFIX,sinocld.com,Direct
 HOST-SUFFIX,sisiim.com,Direct
 HOST-SUFFIX,sixloy428.top,Direct
 HOST-SUFFIX,sjchess.com,Direct
@@ -1476,6 +1481,7 @@ HOST-SUFFIX,wushuangai.com,Direct
 HOST-SUFFIX,www.ojrq.net,Direct
 HOST-SUFFIX,wwwh.eu.org,Direct
 HOST-SUFFIX,wwwwqq.com,Direct
+HOST-SUFFIX,wx-gascloud.com,Direct
 HOST-SUFFIX,wxdw.top,Direct
 HOST-SUFFIX,wyswgb.com,Direct
 HOST-SUFFIX,x-gpu.com,Direct

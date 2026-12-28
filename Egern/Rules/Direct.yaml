@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1865
+# 规则统计: 1871
 
 no_resolve: true
 domain_set:
@@ -146,6 +146,7 @@ domain_suffix_set:
   - 115cdn.de
   - 123795.com
   - 123clouddisk.com
+  - 123jx.vip
   - 1254225.com
   - 12zayb.com
   - 1335273.com
@@ -747,6 +748,7 @@ domain_suffix_set:
   - hkchat.app
   - hnchasing.com
   - hndk1.com
+  - hnxsl.top
   - hnxzctec.com
   - hnzjyw.com
   - ho9.cc
@@ -1181,6 +1183,7 @@ domain_suffix_set:
   - qianyuanshutou.com
   - qiaoqiaoyun.com
   - qiaoxuesi.com
+  - qibook.com
   - qingjiansoft.com
   - qinglue.com
   - qiongshu.net
@@ -1192,6 +1195,7 @@ domain_suffix_set:
   - qpe27.top
   - qqzeng.com
   - qswpt.com
+  - quanpt.com
   - quanxinfu.com
   - quanzhua.com
   - qushuiyin.ink
@@ -1269,6 +1273,7 @@ domain_suffix_set:
   - shuqiandiqiu.com
   - shytkjgs.com
   - shyxhy.com
+  - sinocld.com
   - sisiim.com
   - sixloy428.top
   - sjchess.com
@@ -1479,6 +1484,7 @@ domain_suffix_set:
   - www.ojrq.net
   - wwwh.eu.org
   - wwwwqq.com
+  - wx-gascloud.com
   - wxdw.top
   - wyswgb.com
   - x-gpu.com

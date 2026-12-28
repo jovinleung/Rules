@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1865
+# 规则统计: 1871
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -143,6 +143,7 @@ DOMAIN-SUFFIX,112114.xyz
 DOMAIN-SUFFIX,115cdn.de
 DOMAIN-SUFFIX,123795.com
 DOMAIN-SUFFIX,123clouddisk.com
+DOMAIN-SUFFIX,123jx.vip
 DOMAIN-SUFFIX,1254225.com
 DOMAIN-SUFFIX,12zayb.com
 DOMAIN-SUFFIX,1335273.com
@@ -744,6 +745,7 @@ DOMAIN-SUFFIX,hjgdrop.cc
 DOMAIN-SUFFIX,hkchat.app
 DOMAIN-SUFFIX,hnchasing.com
 DOMAIN-SUFFIX,hndk1.com
+DOMAIN-SUFFIX,hnxsl.top
 DOMAIN-SUFFIX,hnxzctec.com
 DOMAIN-SUFFIX,hnzjyw.com
 DOMAIN-SUFFIX,ho9.cc
@@ -1178,6 +1180,7 @@ DOMAIN-SUFFIX,qianxueyunke.com
 DOMAIN-SUFFIX,qianyuanshutou.com
 DOMAIN-SUFFIX,qiaoqiaoyun.com
 DOMAIN-SUFFIX,qiaoxuesi.com
+DOMAIN-SUFFIX,qibook.com
 DOMAIN-SUFFIX,qingjiansoft.com
 DOMAIN-SUFFIX,qinglue.com
 DOMAIN-SUFFIX,qiongshu.net
@@ -1189,6 +1192,7 @@ DOMAIN-SUFFIX,qmpx.net
 DOMAIN-SUFFIX,qpe27.top
 DOMAIN-SUFFIX,qqzeng.com
 DOMAIN-SUFFIX,qswpt.com
+DOMAIN-SUFFIX,quanpt.com
 DOMAIN-SUFFIX,quanxinfu.com
 DOMAIN-SUFFIX,quanzhua.com
 DOMAIN-SUFFIX,qushuiyin.ink
@@ -1266,6 +1270,7 @@ DOMAIN-SUFFIX,shunjing.xin
 DOMAIN-SUFFIX,shuqiandiqiu.com
 DOMAIN-SUFFIX,shytkjgs.com
 DOMAIN-SUFFIX,shyxhy.com
+DOMAIN-SUFFIX,sinocld.com
 DOMAIN-SUFFIX,sisiim.com
 DOMAIN-SUFFIX,sixloy428.top
 DOMAIN-SUFFIX,sjchess.com
@@ -1476,6 +1481,7 @@ DOMAIN-SUFFIX,wushuangai.com
 DOMAIN-SUFFIX,www.ojrq.net
 DOMAIN-SUFFIX,wwwh.eu.org
 DOMAIN-SUFFIX,wwwwqq.com
+DOMAIN-SUFFIX,wx-gascloud.com
 DOMAIN-SUFFIX,wxdw.top
 DOMAIN-SUFFIX,wyswgb.com
 DOMAIN-SUFFIX,x-gpu.com

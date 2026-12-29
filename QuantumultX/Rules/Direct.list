@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1873
+# 规则统计: 1874
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -283,6 +283,7 @@ HOST-SUFFIX,aigodlike.com,Direct
 HOST-SUFFIX,aihubmix.com,Direct
 HOST-SUFFIX,aimes-soft.com,Direct
 HOST-SUFFIX,ainfinit.com,Direct
+HOST-SUFFIX,ainomam.com,Direct
 HOST-SUFFIX,aisnogames.com,Direct
 HOST-SUFFIX,aistudio-app.com,Direct
 HOST-SUFFIX,aitongqian.com,Direct

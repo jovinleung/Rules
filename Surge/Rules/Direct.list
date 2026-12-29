@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1873
+# 规则统计: 1874
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -283,6 +283,7 @@ DOMAIN-SUFFIX,aigodlike.com
 DOMAIN-SUFFIX,aihubmix.com
 DOMAIN-SUFFIX,aimes-soft.com
 DOMAIN-SUFFIX,ainfinit.com
+DOMAIN-SUFFIX,ainomam.com
 DOMAIN-SUFFIX,aisnogames.com
 DOMAIN-SUFFIX,aistudio-app.com
 DOMAIN-SUFFIX,aitongqian.com

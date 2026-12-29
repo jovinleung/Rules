@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1871
+# 规则统计: 1873
 
 no_resolve: true
 domain_set:
@@ -986,6 +986,7 @@ domain_suffix_set:
   - lybua.top
   - lyihub.com
   - lyilife.com
+  - lynywlkj.com
   - lyxx.store
   - lzgame.top
   - m-team.cc
@@ -1217,6 +1218,7 @@ domain_suffix_set:
   - ro1029mango.com
   - rockchips.net
   - rocrp.net
+  - rongtai8.com
   - royqh.net
   - rsfcxq.com
   - rsmods.cc

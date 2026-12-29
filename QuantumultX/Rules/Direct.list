@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1871
+# 规则统计: 1873
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -983,6 +983,7 @@ HOST-SUFFIX,lx51ib3szv.cc,Direct
 HOST-SUFFIX,lybua.top,Direct
 HOST-SUFFIX,lyihub.com,Direct
 HOST-SUFFIX,lyilife.com,Direct
+HOST-SUFFIX,lynywlkj.com,Direct
 HOST-SUFFIX,lyxx.store,Direct
 HOST-SUFFIX,lzgame.top,Direct
 HOST-SUFFIX,m-team.cc,Direct
@@ -1214,6 +1215,7 @@ HOST-SUFFIX,rkgamingstore.com,Direct
 HOST-SUFFIX,ro1029mango.com,Direct
 HOST-SUFFIX,rockchips.net,Direct
 HOST-SUFFIX,rocrp.net,Direct
+HOST-SUFFIX,rongtai8.com,Direct
 HOST-SUFFIX,royqh.net,Direct
 HOST-SUFFIX,rsfcxq.com,Direct
 HOST-SUFFIX,rsmods.cc,Direct

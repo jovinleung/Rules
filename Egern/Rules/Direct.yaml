@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1874
+# 规则统计: 1875
 
 no_resolve: true
 domain_set:
@@ -1200,6 +1200,7 @@ domain_suffix_set:
   - quanpt.com
   - quanxinfu.com
   - quanzhua.com
+  - quarkpicture.com
   - qushuiyin.ink
   - quwan.co
   - quxuanshu.com

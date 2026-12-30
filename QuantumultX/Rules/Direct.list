@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1874
+# 规则统计: 1875
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -1197,6 +1197,7 @@ HOST-SUFFIX,qswpt.com,Direct
 HOST-SUFFIX,quanpt.com,Direct
 HOST-SUFFIX,quanxinfu.com,Direct
 HOST-SUFFIX,quanzhua.com,Direct
+HOST-SUFFIX,quarkpicture.com,Direct
 HOST-SUFFIX,qushuiyin.ink,Direct
 HOST-SUFFIX,quwan.co,Direct
 HOST-SUFFIX,quxuanshu.com,Direct

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1874
+# 规则统计: 1875
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -1197,6 +1197,7 @@ DOMAIN-SUFFIX,qswpt.com
 DOMAIN-SUFFIX,quanpt.com
 DOMAIN-SUFFIX,quanxinfu.com
 DOMAIN-SUFFIX,quanzhua.com
+DOMAIN-SUFFIX,quarkpicture.com
 DOMAIN-SUFFIX,qushuiyin.ink
 DOMAIN-SUFFIX,quwan.co
 DOMAIN-SUFFIX,quxuanshu.com

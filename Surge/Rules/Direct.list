@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1875
+# 规则统计: 1880
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -154,6 +154,7 @@ DOMAIN-SUFFIX,17227877.com
 DOMAIN-SUFFIX,17van.com
 DOMAIN-SUFFIX,18927710.com
 DOMAIN-SUFFIX,1996999.xyz
+DOMAIN-SUFFIX,1lg35zb.cc
 DOMAIN-SUFFIX,1o057bolbb.com
 DOMAIN-SUFFIX,1panel.dev
 DOMAIN-SUFFIX,204cloud.com
@@ -448,6 +449,7 @@ DOMAIN-SUFFIX,cloudservice.games
 DOMAIN-SUFFIX,cmbc.run
 DOMAIN-SUFFIX,cmhk.com
 DOMAIN-SUFFIX,cmrh.com
+DOMAIN-SUFFIX,cmsrict.com
 DOMAIN-SUFFIX,cn-music.mefun.vip
 DOMAIN-SUFFIX,cnb.space
 DOMAIN-SUFFIX,cnspeedtest.cn
@@ -497,6 +499,7 @@ DOMAIN-SUFFIX,dell.com
 DOMAIN-SUFFIX,dfhog.com
 DOMAIN-SUFFIX,dg3yy.com
 DOMAIN-SUFFIX,dggdjt.com
+DOMAIN-SUFFIX,dgkux3v.cc
 DOMAIN-SUFFIX,dhjsnx.com
 DOMAIN-SUFFIX,dhub.kubesre.xyz
 DOMAIN-SUFFIX,diandaojia.net
@@ -558,6 +561,7 @@ DOMAIN-SUFFIX,eye4cloud.com
 DOMAIN-SUFFIX,eyosc.com
 DOMAIN-SUFFIX,f691ax6.cc
 DOMAIN-SUFFIX,faka163.com
+DOMAIN-SUFFIX,fanconn.com
 DOMAIN-SUFFIX,faramita.cloud
 DOMAIN-SUFFIX,fastify.cc
 DOMAIN-SUFFIX,fb71ef91e1014.beer
@@ -791,6 +795,7 @@ DOMAIN-SUFFIX,hwzuku.com
 DOMAIN-SUFFIX,hx0.store
 DOMAIN-SUFFIX,hxzhyl.com
 DOMAIN-SUFFIX,hybiome.com
+DOMAIN-SUFFIX,hz-lawyer.com
 DOMAIN-SUFFIX,hzhuanen.top
 DOMAIN-SUFFIX,hzlawyer.net
 DOMAIN-SUFFIX,hzqsn.com

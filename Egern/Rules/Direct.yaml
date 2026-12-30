@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1875
+# 规则统计: 1880
 
 no_resolve: true
 domain_set:
@@ -157,6 +157,7 @@ domain_suffix_set:
   - 17van.com
   - 18927710.com
   - 1996999.xyz
+  - 1lg35zb.cc
   - 1o057bolbb.com
   - 1panel.dev
   - 204cloud.com
@@ -451,6 +452,7 @@ domain_suffix_set:
   - cmbc.run
   - cmhk.com
   - cmrh.com
+  - cmsrict.com
   - cn-music.mefun.vip
   - cnb.space
   - cnspeedtest.cn
@@ -500,6 +502,7 @@ domain_suffix_set:
   - dfhog.com
   - dg3yy.com
   - dggdjt.com
+  - dgkux3v.cc
   - dhjsnx.com
   - dhub.kubesre.xyz
   - diandaojia.net
@@ -561,6 +564,7 @@ domain_suffix_set:
   - eyosc.com
   - f691ax6.cc
   - faka163.com
+  - fanconn.com
   - faramita.cloud
   - fastify.cc
   - fb71ef91e1014.beer
@@ -794,6 +798,7 @@ domain_suffix_set:
   - hx0.store
   - hxzhyl.com
   - hybiome.com
+  - hz-lawyer.com
   - hzhuanen.top
   - hzlawyer.net
   - hzqsn.com

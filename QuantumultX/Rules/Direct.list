@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1875
+# 规则统计: 1880
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -154,6 +154,7 @@ HOST-SUFFIX,17227877.com,Direct
 HOST-SUFFIX,17van.com,Direct
 HOST-SUFFIX,18927710.com,Direct
 HOST-SUFFIX,1996999.xyz,Direct
+HOST-SUFFIX,1lg35zb.cc,Direct
 HOST-SUFFIX,1o057bolbb.com,Direct
 HOST-SUFFIX,1panel.dev,Direct
 HOST-SUFFIX,204cloud.com,Direct
@@ -448,6 +449,7 @@ HOST-SUFFIX,cloudservice.games,Direct
 HOST-SUFFIX,cmbc.run,Direct
 HOST-SUFFIX,cmhk.com,Direct
 HOST-SUFFIX,cmrh.com,Direct
+HOST-SUFFIX,cmsrict.com,Direct
 HOST-SUFFIX,cn-music.mefun.vip,Direct
 HOST-SUFFIX,cnb.space,Direct
 HOST-SUFFIX,cnspeedtest.cn,Direct
@@ -497,6 +499,7 @@ HOST-SUFFIX,dell.com,Direct
 HOST-SUFFIX,dfhog.com,Direct
 HOST-SUFFIX,dg3yy.com,Direct
 HOST-SUFFIX,dggdjt.com,Direct
+HOST-SUFFIX,dgkux3v.cc,Direct
 HOST-SUFFIX,dhjsnx.com,Direct
 HOST-SUFFIX,dhub.kubesre.xyz,Direct
 HOST-SUFFIX,diandaojia.net,Direct
@@ -558,6 +561,7 @@ HOST-SUFFIX,eye4cloud.com,Direct
 HOST-SUFFIX,eyosc.com,Direct
 HOST-SUFFIX,f691ax6.cc,Direct
 HOST-SUFFIX,faka163.com,Direct
+HOST-SUFFIX,fanconn.com,Direct
 HOST-SUFFIX,faramita.cloud,Direct
 HOST-SUFFIX,fastify.cc,Direct
 HOST-SUFFIX,fb71ef91e1014.beer,Direct
@@ -791,6 +795,7 @@ HOST-SUFFIX,hwzuku.com,Direct
 HOST-SUFFIX,hx0.store,Direct
 HOST-SUFFIX,hxzhyl.com,Direct
 HOST-SUFFIX,hybiome.com,Direct
+HOST-SUFFIX,hz-lawyer.com,Direct
 HOST-SUFFIX,hzhuanen.top,Direct
 HOST-SUFFIX,hzlawyer.net,Direct
 HOST-SUFFIX,hzqsn.com,Direct

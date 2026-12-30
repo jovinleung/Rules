@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1880
+# 规则统计: 1882
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -916,6 +916,8 @@ DOMAIN-SUFFIX,kelexuexi.com
 DOMAIN-SUFFIX,keyoo.com
 DOMAIN-SUFFIX,kgithub.com
 DOMAIN-SUFFIX,kingfeer.com
+DOMAIN-SUFFIX,kingfinecn.com
+DOMAIN-SUFFIX,kingmocn.com
 DOMAIN-SUFFIX,kiwiot.com
 DOMAIN-SUFFIX,kke.com.hk
 DOMAIN-SUFFIX,kkmmy.com

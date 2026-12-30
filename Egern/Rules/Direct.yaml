@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1880
+# 规则统计: 1882
 
 no_resolve: true
 domain_set:
@@ -919,6 +919,8 @@ domain_suffix_set:
   - keyoo.com
   - kgithub.com
   - kingfeer.com
+  - kingfinecn.com
+  - kingmocn.com
   - kiwiot.com
   - kke.com.hk
   - kkmmy.com

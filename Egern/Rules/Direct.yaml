@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1882
+# 规则统计: 1890
 
 no_resolve: true
 domain_set:
@@ -153,6 +153,7 @@ domain_suffix_set:
   - 14590562.com
   - 153532.com
   - 16688.store
+  - 16pa.top
   - 17227877.com
   - 17van.com
   - 18927710.com
@@ -209,6 +210,7 @@ domain_suffix_set:
   - 55555.ink
   - 56tvc.com
   - 580ai.net
+  - 5laoban.com
   - 60601826.com
   - 618208.xyz
   - 657192.com
@@ -388,6 +390,7 @@ domain_suffix_set:
   - bxlsj.com
   - byyang.top
   - byyoung.top
+  - c2r.top
   - c31lyi3.cc
   - ca-sinfusi.com
   - caetar.com
@@ -898,6 +901,7 @@ domain_suffix_set:
   - jzgj.com
   - jztysg.com
   - jzywy.com
+  - kabaojiedan.com
   - kaihong.com
   - kaijiacloud.com
   - kaijiejinrong.com
@@ -939,6 +943,7 @@ domain_suffix_set:
   - kwai.net
   - lanjiemao.com
   - lanyun.net
+  - lanzb.com
   - laogongju.com
   - latexlive.com
   - laupqc.com
@@ -948,6 +953,7 @@ domain_suffix_set:
   - ldboost.com
   - ldd678.com
   - leadweigh.com
+  - leaflow.net
   - leelen.com
   - letaoedu.com
   - letnovel3.com
@@ -1388,6 +1394,7 @@ domain_suffix_set:
   - tlkg.com
   - tluyou.com
   - tmallyc.com
+  - tmoretek.com
   - tmwanba.com
   - tnas.link
   - tnas.online
@@ -1616,6 +1623,7 @@ domain_suffix_set:
   - youkuimg.icu
   - youqian.pro
   - youzhiyouxing.com
+  - yoyoadx.com
   - yrqvlchq5.com
   - ysdps.com
   - yshoufa.com

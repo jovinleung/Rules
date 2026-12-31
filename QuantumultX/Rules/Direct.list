@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1882
+# 规则统计: 1890
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -150,6 +150,7 @@ HOST-SUFFIX,1335273.com,Direct
 HOST-SUFFIX,14590562.com,Direct
 HOST-SUFFIX,153532.com,Direct
 HOST-SUFFIX,16688.store,Direct
+HOST-SUFFIX,16pa.top,Direct
 HOST-SUFFIX,17227877.com,Direct
 HOST-SUFFIX,17van.com,Direct
 HOST-SUFFIX,18927710.com,Direct
@@ -206,6 +207,7 @@ HOST-SUFFIX,54684661.com,Direct
 HOST-SUFFIX,55555.ink,Direct
 HOST-SUFFIX,56tvc.com,Direct
 HOST-SUFFIX,580ai.net,Direct
+HOST-SUFFIX,5laoban.com,Direct
 HOST-SUFFIX,60601826.com,Direct
 HOST-SUFFIX,618208.xyz,Direct
 HOST-SUFFIX,657192.com,Direct
@@ -385,6 +387,7 @@ HOST-SUFFIX,bxjddjt.com,Direct
 HOST-SUFFIX,bxlsj.com,Direct
 HOST-SUFFIX,byyang.top,Direct
 HOST-SUFFIX,byyoung.top,Direct
+HOST-SUFFIX,c2r.top,Direct
 HOST-SUFFIX,c31lyi3.cc,Direct
 HOST-SUFFIX,ca-sinfusi.com,Direct
 HOST-SUFFIX,caetar.com,Direct
@@ -895,6 +898,7 @@ HOST-SUFFIX,jzagile.com,Direct
 HOST-SUFFIX,jzgj.com,Direct
 HOST-SUFFIX,jztysg.com,Direct
 HOST-SUFFIX,jzywy.com,Direct
+HOST-SUFFIX,kabaojiedan.com,Direct
 HOST-SUFFIX,kaihong.com,Direct
 HOST-SUFFIX,kaijiacloud.com,Direct
 HOST-SUFFIX,kaijiejinrong.com,Direct
@@ -936,6 +940,7 @@ HOST-SUFFIX,kuntapp.com,Direct
 HOST-SUFFIX,kwai.net,Direct
 HOST-SUFFIX,lanjiemao.com,Direct
 HOST-SUFFIX,lanyun.net,Direct
+HOST-SUFFIX,lanzb.com,Direct
 HOST-SUFFIX,laogongju.com,Direct
 HOST-SUFFIX,latexlive.com,Direct
 HOST-SUFFIX,laupqc.com,Direct
@@ -945,6 +950,7 @@ HOST-SUFFIX,lckmzx.com,Direct
 HOST-SUFFIX,ldboost.com,Direct
 HOST-SUFFIX,ldd678.com,Direct
 HOST-SUFFIX,leadweigh.com,Direct
+HOST-SUFFIX,leaflow.net,Direct
 HOST-SUFFIX,leelen.com,Direct
 HOST-SUFFIX,letaoedu.com,Direct
 HOST-SUFFIX,letnovel3.com,Direct
@@ -1385,6 +1391,7 @@ HOST-SUFFIX,tjnhscgs.com,Direct
 HOST-SUFFIX,tlkg.com,Direct
 HOST-SUFFIX,tluyou.com,Direct
 HOST-SUFFIX,tmallyc.com,Direct
+HOST-SUFFIX,tmoretek.com,Direct
 HOST-SUFFIX,tmwanba.com,Direct
 HOST-SUFFIX,tnas.link,Direct
 HOST-SUFFIX,tnas.online,Direct
@@ -1613,6 +1620,7 @@ HOST-SUFFIX,yoouxuan.com,Direct
 HOST-SUFFIX,youkuimg.icu,Direct
 HOST-SUFFIX,youqian.pro,Direct
 HOST-SUFFIX,youzhiyouxing.com,Direct
+HOST-SUFFIX,yoyoadx.com,Direct
 HOST-SUFFIX,yrqvlchq5.com,Direct
 HOST-SUFFIX,ysdps.com,Direct
 HOST-SUFFIX,yshoufa.com,Direct

@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1891
+# 规则统计: 1893
 
 no_resolve: true
 domain_set:
@@ -354,6 +354,7 @@ domain_suffix_set:
   - baoku.one
   - baominggongju.com
   - batchat.com
+  - bb1y.com
   - bdcb.cc
   - beautifulcarrot.com
   - belimked.com
@@ -742,6 +743,7 @@ domain_suffix_set:
   - hexieark.com
   - hexiny.com
   - heysida.com
+  - heyyodj.com
   - hezuvip.com
   - hf-mirror.com
   - hfhs8x.info

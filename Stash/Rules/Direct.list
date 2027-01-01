@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1891
+# 规则统计: 1893
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -351,6 +351,7 @@ DOMAIN-SUFFIX,banxueketang.com
 DOMAIN-SUFFIX,baoku.one
 DOMAIN-SUFFIX,baominggongju.com
 DOMAIN-SUFFIX,batchat.com
+DOMAIN-SUFFIX,bb1y.com
 DOMAIN-SUFFIX,bdcb.cc
 DOMAIN-SUFFIX,beautifulcarrot.com
 DOMAIN-SUFFIX,belimked.com
@@ -739,6 +740,7 @@ DOMAIN-SUFFIX,hellotalk.com
 DOMAIN-SUFFIX,hexieark.com
 DOMAIN-SUFFIX,hexiny.com
 DOMAIN-SUFFIX,heysida.com
+DOMAIN-SUFFIX,heyyodj.com
 DOMAIN-SUFFIX,hezuvip.com
 DOMAIN-SUFFIX,hf-mirror.com
 DOMAIN-SUFFIX,hfhs8x.info

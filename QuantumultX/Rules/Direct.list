@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1891
+# 规则统计: 1893
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -351,6 +351,7 @@ HOST-SUFFIX,banxueketang.com,Direct
 HOST-SUFFIX,baoku.one,Direct
 HOST-SUFFIX,baominggongju.com,Direct
 HOST-SUFFIX,batchat.com,Direct
+HOST-SUFFIX,bb1y.com,Direct
 HOST-SUFFIX,bdcb.cc,Direct
 HOST-SUFFIX,beautifulcarrot.com,Direct
 HOST-SUFFIX,belimked.com,Direct
@@ -739,6 +740,7 @@ HOST-SUFFIX,hellotalk.com,Direct
 HOST-SUFFIX,hexieark.com,Direct
 HOST-SUFFIX,hexiny.com,Direct
 HOST-SUFFIX,heysida.com,Direct
+HOST-SUFFIX,heyyodj.com,Direct
 HOST-SUFFIX,hezuvip.com,Direct
 HOST-SUFFIX,hf-mirror.com,Direct
 HOST-SUFFIX,hfhs8x.info,Direct

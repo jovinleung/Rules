@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1890
+# 规则统计: 1891
 
 no_resolve: true
 domain_set:
@@ -1676,6 +1676,7 @@ domain_suffix_set:
   - zqin758.xyz
   - zsdc.eu.org
   - zsytit.com
+  - ztmy.top
   - ztytech.com
   - zudanje.com
   - zuidazym3u8.com

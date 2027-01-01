@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1890
+# 规则统计: 1891
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -1673,6 +1673,7 @@ DOMAIN-SUFFIX,zonlihome.com
 DOMAIN-SUFFIX,zqin758.xyz
 DOMAIN-SUFFIX,zsdc.eu.org
 DOMAIN-SUFFIX,zsytit.com
+DOMAIN-SUFFIX,ztmy.top
 DOMAIN-SUFFIX,ztytech.com
 DOMAIN-SUFFIX,zudanje.com
 DOMAIN-SUFFIX,zuidazym3u8.com

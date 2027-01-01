@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1890
+# 规则统计: 1891
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -1673,6 +1673,7 @@ HOST-SUFFIX,zonlihome.com,Direct
 HOST-SUFFIX,zqin758.xyz,Direct
 HOST-SUFFIX,zsdc.eu.org,Direct
 HOST-SUFFIX,zsytit.com,Direct
+HOST-SUFFIX,ztmy.top,Direct
 HOST-SUFFIX,ztytech.com,Direct
 HOST-SUFFIX,zudanje.com,Direct
 HOST-SUFFIX,zuidazym3u8.com,Direct

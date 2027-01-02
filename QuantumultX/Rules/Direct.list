@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1893
+# 规则统计: 1895
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -524,6 +524,7 @@ HOST-SUFFIX,dockerpull.org,Direct
 HOST-SUFFIX,dockerpull.pw,Direct
 HOST-SUFFIX,dothantech.com,Direct
 HOST-SUFFIX,douqq.com,Direct
+HOST-SUFFIX,dpfydj.com,Direct
 HOST-SUFFIX,drefine.com,Direct
 HOST-SUFFIX,dropiy.com,Direct
 HOST-SUFFIX,drvceo.com,Direct
@@ -752,6 +753,7 @@ HOST-SUFFIX,hijin.vip,Direct
 HOST-SUFFIX,hiocloud.com,Direct
 HOST-SUFFIX,hiwms.com,Direct
 HOST-SUFFIX,hjgdrop.cc,Direct
+HOST-SUFFIX,hjryxl.com,Direct
 HOST-SUFFIX,hkchat.app,Direct
 HOST-SUFFIX,hnchasing.com,Direct
 HOST-SUFFIX,hndk1.com,Direct

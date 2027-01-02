@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1893
+# 规则统计: 1895
 
 no_resolve: true
 domain_set:
@@ -527,6 +527,7 @@ domain_suffix_set:
   - dockerpull.pw
   - dothantech.com
   - douqq.com
+  - dpfydj.com
   - drefine.com
   - dropiy.com
   - drvceo.com
@@ -755,6 +756,7 @@ domain_suffix_set:
   - hiocloud.com
   - hiwms.com
   - hjgdrop.cc
+  - hjryxl.com
   - hkchat.app
   - hnchasing.com
   - hndk1.com

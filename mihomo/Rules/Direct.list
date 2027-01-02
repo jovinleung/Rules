@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1893
+# 规则统计: 1895
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -524,6 +524,7 @@ DOMAIN-SUFFIX,dockerpull.org
 DOMAIN-SUFFIX,dockerpull.pw
 DOMAIN-SUFFIX,dothantech.com
 DOMAIN-SUFFIX,douqq.com
+DOMAIN-SUFFIX,dpfydj.com
 DOMAIN-SUFFIX,drefine.com
 DOMAIN-SUFFIX,dropiy.com
 DOMAIN-SUFFIX,drvceo.com
@@ -752,6 +753,7 @@ DOMAIN-SUFFIX,hijin.vip
 DOMAIN-SUFFIX,hiocloud.com
 DOMAIN-SUFFIX,hiwms.com
 DOMAIN-SUFFIX,hjgdrop.cc
+DOMAIN-SUFFIX,hjryxl.com
 DOMAIN-SUFFIX,hkchat.app
 DOMAIN-SUFFIX,hnchasing.com
 DOMAIN-SUFFIX,hndk1.com

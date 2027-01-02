@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1895
+# 规则统计: 1897
 
 no_resolve: true
 domain_set:
@@ -162,6 +162,7 @@ domain_suffix_set:
   - 1o057bolbb.com
   - 1panel.dev
   - 204cloud.com
+  - 207888.xyz
   - 225284.xyz
   - 23hh.la
   - 25mao.com
@@ -433,6 +434,7 @@ domain_suffix_set:
   - chii.in
   - china-amass.com
   - chinatle.com
+  - chiptier.com
   - chixiatech.com
   - chocolateswap.com
   - chuangke.tv

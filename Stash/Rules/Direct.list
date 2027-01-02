@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1895
+# 规则统计: 1897
 
 DOMAIN,DST-PORT,7844
 DOMAIN,SRC-PORT,41641
@@ -159,6 +159,7 @@ DOMAIN-SUFFIX,1lg35zb.cc
 DOMAIN-SUFFIX,1o057bolbb.com
 DOMAIN-SUFFIX,1panel.dev
 DOMAIN-SUFFIX,204cloud.com
+DOMAIN-SUFFIX,207888.xyz
 DOMAIN-SUFFIX,225284.xyz
 DOMAIN-SUFFIX,23hh.la
 DOMAIN-SUFFIX,25mao.com
@@ -430,6 +431,7 @@ DOMAIN-SUFFIX,chessease.net
 DOMAIN-SUFFIX,chii.in
 DOMAIN-SUFFIX,china-amass.com
 DOMAIN-SUFFIX,chinatle.com
+DOMAIN-SUFFIX,chiptier.com
 DOMAIN-SUFFIX,chixiatech.com
 DOMAIN-SUFFIX,chocolateswap.com
 DOMAIN-SUFFIX,chuangke.tv

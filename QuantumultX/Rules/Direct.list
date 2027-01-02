@@ -1,5 +1,5 @@
 # 规则名称: Direct
-# 规则统计: 1895
+# 规则统计: 1897
 
 HOST,DST-PORT,7844,Direct
 HOST,SRC-PORT,41641,Direct
@@ -159,6 +159,7 @@ HOST-SUFFIX,1lg35zb.cc,Direct
 HOST-SUFFIX,1o057bolbb.com,Direct
 HOST-SUFFIX,1panel.dev,Direct
 HOST-SUFFIX,204cloud.com,Direct
+HOST-SUFFIX,207888.xyz,Direct
 HOST-SUFFIX,225284.xyz,Direct
 HOST-SUFFIX,23hh.la,Direct
 HOST-SUFFIX,25mao.com,Direct
@@ -430,6 +431,7 @@ HOST-SUFFIX,chessease.net,Direct
 HOST-SUFFIX,chii.in,Direct
 HOST-SUFFIX,china-amass.com,Direct
 HOST-SUFFIX,chinatle.com,Direct
+HOST-SUFFIX,chiptier.com,Direct
 HOST-SUFFIX,chixiatech.com,Direct
 HOST-SUFFIX,chocolateswap.com,Direct
 HOST-SUFFIX,chuangke.tv,Direct
